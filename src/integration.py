@@ -11,3 +11,11 @@ def integrate(practitioners, hospitals, output_dir):
     h = h.pivot(index="Year", columns="Type", values="Count").reset_index()
     h.columns.name = None
     h = h.rename(columns={"Government":"Government Hospitals","Private":"Private Hospitals"})
+    # Separate files preserve different coverage and units.
+    p.to_csv(output_dir / "practitioner_annual_summary.csv", index=False)
+    h.to_csv(output_dir / "hospital_annual_summary.csv", index=False)
+    pd.DataFrame([
+        {"Dataset":"T9_14","Measure":"Government medical practitioners","Start year":2013,"End year":2023,"Unit":"Persons/count"},
+        {"Dataset":"T9_18","Measure":"Regulated hospitals by ownership type","Start year":2020,"End year":2024,"Unit":"Hospitals/count"}
+    ]).to_csv(output_dir / "integrated_data_catalog.csv", index=False)
+    return p, h

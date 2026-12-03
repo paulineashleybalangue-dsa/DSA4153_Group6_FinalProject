@@ -31,4 +31,36 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
     wide["Matches"] = wide["Total"] == wide["Government"] + wide["Private"]
     for _, r in wide.loc[~wide.Matches].iterrows():
         issues.append(f"Hospital type mismatch: {r['Year']} {r['Region']}")
+
+        # Compare parsed raw results with cleaned reference files, without replacing raw values.
+    cleaned_dir = Path(cleaned_dir)
+    ref_h = pd.read_csv(cleaned_dir / "T9_18_cleaned.csv")
+    ref_p = pd.read_csv(cleaned_dir / "T9_14_cleaned.csv")
+    h_map = {
+        "BARMM":"BARMM", "Cordillera Administrative Region":"Cordillera Administrative Region",
+        "MIMAROPA Region":"MIMAROPA Region", "NCR - National Capital Region":"NCR - National Capital Region",
+        "Region I - Ilocos Region":"Region I - Ilocos Region", "Region II - Cagayan Valley":"Region II - Cagayan Valley",
+        "Region III - Central Luzon":"Region III - Central Luzon", "Region IV-A CALABARZON":"Region IV-A  CALABARZON",
+        "Region IX - Zamboanga Peninsula":"Region IX - Zamboanga Peninsula", "Region V - Bicol Region":"Region V - Bicol Region",
+        "Region VI - Western Visayas":"Region VI - Western Visayas", "Region VII - Central Visayas":"Region VII - Central Visayas",
+        "Region VIII - Eastern Visayas":"Region VIII - Eastern Visayas", "Region X - Northern Mindanao":"Region X - Northern Mindanao",
+        "Region XI - Davao Region":"Region XI - Davao Region", "Region XII - SOCCSKSARGEN":"Region XII - SOCCSKSARGEN",
+        "Region XIII - Caraga":"Region XIII - Caraga"
+    }
+    mismatch_count = 0
+    for _, r in hospitals.iterrows():
+        col = h_map[r.Region]
+        match = ref_h[(ref_h.Year == r.Year) & (ref_h.Type == r.Type)]
+        if len(match) and int(match.iloc[0][col]) != int(r.Count):
+            mismatch_count += 1
+    # Practitioner cleaned file uses abbreviated region names; compare using fixed positional mapping.
+    p_ref_cols = ["NCR a","CAR","I b","II b","III b","IV-A","MIMA-ROPA","V b","VI","VII","VIII b","IX b","X","XI","XII b","Caraga","BARMM"]
+    for _, r in practitioners.iterrows():
+        match = ref_p[(ref_p.Year == r.Year) & (ref_p["Medical Practitioners"] == r["Medical Practitioners"])]
+        if len(match):
+            col = p_ref_cols[["NCR","CAR","Region I","Region II","Region III","Region IV-A","MIMAROPA","Region V","Region VI","Region VII","Region VIII","Region IX","Region X","Region XI","Region XII","Caraga","BARMM"].index(r.Region)]
+            if int(match.iloc[0][col]) != int(r.Count):
+                mismatch_count += 1
+    if mismatch_count:
+        issues.append(f"Raw-to-cleaned reference differences: {mismatch_count} cell(s). Raw values retained.")
         

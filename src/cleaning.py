@@ -48,3 +48,24 @@ def parse_practitioners(raw_path):
     if result.empty:
         raise ValueError("No practitioner records found in raw file.")
     return result
+
+def parse_hospitals(raw_path):
+    """Parse T9_18 wide year/type columns into one record per year/type/region."""
+    df = pd.read_csv(raw_path, header=None, dtype=str, keep_default_na=False)
+    records = []
+    for _, row in df.iterrows():
+        label = re.sub(r"\s+", " ", str(row.iloc[0])).strip()
+        if label not in {"Total Number of Hospitals", *[re.sub(r"\s+", " ", x).strip() for x in HOSPITAL_REGIONS]}:
+            continue
+        if label == "Total Number of Hospitals":
+            continue
+        region = re.sub(r"\s+", " ", label).strip()
+        for year_index, year in enumerate(range(2020, 2025)):
+            start = 1 + year_index * 3
+            total, government, private = (_num(row.iloc[start+i]) for i in range(3))
+            for kind, value in (("Total", total), ("Government", government), ("Private", private)):
+                records.append({"Year": year, "Type": kind, "Region": region, "Count": value})
+    result = pd.DataFrame(records)
+    if result.empty:
+        raise ValueError("No hospital records found in raw file.")
+    return result

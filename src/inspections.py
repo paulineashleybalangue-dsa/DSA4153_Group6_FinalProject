@@ -12,3 +12,6 @@ def inspect_file(path):
         "nonempty_rows": int((raw.apply(lambda r: any(str(x).strip() for x in r), axis=1)).sum()),
         "preview": raw.head(6).fillna("").to_dict(orient="records")
     }
+
+def inspect_inputs(raw_dir):
+    return [inspect_file(Path(raw_dir) / name) for name in ("T9_14_raw.csv", "T9_18_raw.csv")]

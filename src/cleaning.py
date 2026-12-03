@@ -23,3 +23,28 @@ def _num(value):
     if not s or s.lower() in {"nan", "na", "-", "—"}:
         return None
     return int(float(s))
+
+def parse_practitioners(raw_path):
+    """Parse the annual blocks in T9_14 raw source; raw values remain authoritative."""
+    df = pd.read_csv(raw_path, header=None, dtype=str, keep_default_na=False)
+    records = []
+    current_year = None
+    for _, row in df.iterrows():
+        first = str(row.iloc[0]).strip()
+        if re.fullmatch(r"20\d{2}|201\d", first):
+            current_year = int(first)
+            continue
+        category = first.title()
+        if current_year and category in {"Doctors", "Dentists", "Nurses", "Midwives"}:
+            total = _num(row.iloc[1]) if len(row) > 1 else None
+            # The source has 17 regional columns after the blank separator.
+            values = [_num(row.iloc[i]) for i in range(3, min(20, len(row)))]
+            if len(values) != 17:
+                raise ValueError(f"Expected 17 regional values for {current_year} {category}; got {len(values)}")
+            for region, value in zip(PRACTITIONER_REGIONS, values):
+                records.append({"Year": current_year, "Medical Practitioners": category,
+                                "Region": region, "Count": value, "National Total": total})
+    result = pd.DataFrame(records)
+    if result.empty:
+        raise ValueError("No practitioner records found in raw file.")
+    return result

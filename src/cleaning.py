@@ -17,3 +17,9 @@ HOSPITAL_REGIONS = [
     "Region X - Northern Mindanao", "Region XI - Davao Region",
     "Region XII - SOCCSKSARGEN", "Region XIII - Caraga"
 ]
+
+def _num(value):
+    s = str(value).strip().replace(",", "").replace(" ", "")
+    if not s or s.lower() in {"nan", "na", "-", "—"}:
+        return None
+    return int(float(s))

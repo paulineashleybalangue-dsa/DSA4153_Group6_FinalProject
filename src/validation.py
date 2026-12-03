@@ -19,3 +19,16 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
         issues.append("Practitioner year coverage differs from 2013-2023.")
     if set(hospitals["Year"].unique()) != set(range(2020, 2025)):
         issues.append("Hospital year coverage differs from 2020-2024.")
+
+           # Regional totals vs national totals in practitioner source.
+    pcheck = practitioners.groupby(["Year","Medical Practitioners"]).agg(
+        Regional_Sum=("Count","sum"), National_Total=("National Total","first")).reset_index()
+    pcheck["Matches"] = pcheck["Regional_Sum"] == pcheck["National_Total"]
+    for _, r in pcheck.loc[~pcheck.Matches].iterrows():
+        issues.append(f"Practitioner total mismatch: {r['Year']} {r['Medical Practitioners']}")
+    # Government + private must equal total by year and region.
+    wide = hospitals.pivot_table(index=["Year","Region"], columns="Type", values="Count", aggfunc="first").reset_index()
+    wide["Matches"] = wide["Total"] == wide["Government"] + wide["Private"]
+    for _, r in wide.loc[~wide.Matches].iterrows():
+        issues.append(f"Hospital type mismatch: {r['Year']} {r['Region']}")
+        

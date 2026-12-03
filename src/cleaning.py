@@ -69,3 +69,17 @@ def parse_hospitals(raw_path):
     if result.empty:
         raise ValueError("No hospital records found in raw file.")
     return result
+
+def clean_raw_datasets(raw_dir, output_dir):
+    raw_dir, output_dir = Path(raw_dir), Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    practitioners = parse_practitioners(raw_dir / "T9_14_raw.csv")
+    hospitals = parse_hospitals(raw_dir / "T9_18_raw.csv")
+    # Export normalized, analysis-ready files.
+    practitioners.to_csv(output_dir / "medical_practitioners_long.csv", index=False)
+    hospitals.to_csv(output_dir / "regulated_hospitals_long.csv", index=False)
+    practitioners.pivot_table(index=["Year", "Medical Practitioners"], columns="Region",
+        values="Count", aggfunc="first").reset_index().to_csv(output_dir / "medical_practitioners_wide.csv", index=False)
+    hospitals.pivot_table(index=["Year", "Type"], columns="Region",
+        values="Count", aggfunc="first").reset_index().to_csv(output_dir / "regulated_hospitals_wide.csv", index=False)
+    return practitioners, hospitals

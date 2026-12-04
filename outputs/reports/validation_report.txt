@@ -1,0 +1,8 @@
+Validation status: PASS
+Practitioner rows: 748
+Hospital rows: 255
+Practitioner national-total checks passed: 44/44
+Hospital Total = Government + Private checks passed: 85/85
+Raw-to-cleaned differing cells: 0
+Notes: Raw CSV files are the processing source; cleaned CSV files are comparison references only.
+Issues: None

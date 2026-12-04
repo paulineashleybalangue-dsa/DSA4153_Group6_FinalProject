@@ -1,0 +1,749 @@
+Year,Medical Practitioners,Region,Count,National Total
+2013,Doctors,NCR,632,2927
+2013,Doctors,CAR,87,2927
+2013,Doctors,Region I,162,2927
+2013,Doctors,Region II,111,2927
+2013,Doctors,Region III,316,2927
+2013,Doctors,Region IV-A,283,2927
+2013,Doctors,MIMAROPA,91,2927
+2013,Doctors,Region V,166,2927
+2013,Doctors,Region VI,254,2927
+2013,Doctors,Region VII,223,2927
+2013,Doctors,Region VIII,159,2927
+2013,Doctors,Region IX,80,2927
+2013,Doctors,Region X,85,2927
+2013,Doctors,Region XI,89,2927
+2013,Doctors,Region XII,119,2927
+2013,Doctors,Caraga,0,2927
+2013,Doctors,BARMM,70,2927
+2013,Dentists,NCR,507,1823
+2013,Dentists,CAR,28,1823
+2013,Dentists,Region I,102,1823
+2013,Dentists,Region II,74,1823
+2013,Dentists,Region III,185,1823
+2013,Dentists,Region IV-A,218,1823
+2013,Dentists,MIMAROPA,55,1823
+2013,Dentists,Region V,82,1823
+2013,Dentists,Region VI,122,1823
+2013,Dentists,Region VII,115,1823
+2013,Dentists,Region VIII,103,1823
+2013,Dentists,Region IX,43,1823
+2013,Dentists,Region X,48,1823
+2013,Dentists,Region XI,61,1823
+2013,Dentists,Region XII,55,1823
+2013,Dentists,Caraga,0,1823
+2013,Dentists,BARMM,25,1823
+2013,Nurses,NCR,866,5632
+2013,Nurses,CAR,190,5632
+2013,Nurses,Region I,230,5632
+2013,Nurses,Region II,233,5632
+2013,Nurses,Region III,570,5632
+2013,Nurses,Region IV-A,621,5632
+2013,Nurses,MIMAROPA,154,5632
+2013,Nurses,Region V,264,5632
+2013,Nurses,Region VI,456,5632
+2013,Nurses,Region VII,529,5632
+2013,Nurses,Region VIII,250,5632
+2013,Nurses,Region IX,210,5632
+2013,Nurses,Region X,289,5632
+2013,Nurses,Region XI,165,5632
+2013,Nurses,Region XII,452,5632
+2013,Nurses,Caraga,0,5632
+2013,Nurses,BARMM,153,5632
+2013,Midwives,NCR,1166,16875
+2013,Midwives,CAR,667,16875
+2013,Midwives,Region I,960,16875
+2013,Midwives,Region II,867,16875
+2013,Midwives,Region III,1678,16875
+2013,Midwives,Region IV-A,1939,16875
+2013,Midwives,MIMAROPA,577,16875
+2013,Midwives,Region V,1004,16875
+2013,Midwives,Region VI,1764,16875
+2013,Midwives,Region VII,1564,16875
+2013,Midwives,Region VIII,963,16875
+2013,Midwives,Region IX,574,16875
+2013,Midwives,Region X,1059,16875
+2013,Midwives,Region XI,725,16875
+2013,Midwives,Region XII,843,16875
+2013,Midwives,Caraga,0,16875
+2013,Midwives,BARMM,525,16875
+2014,Doctors,NCR,632,3002
+2014,Doctors,CAR,94,3002
+2014,Doctors,Region I,162,3002
+2014,Doctors,Region II,109,3002
+2014,Doctors,Region III,299,3002
+2014,Doctors,Region IV-A,235,3002
+2014,Doctors,MIMAROPA,86,3002
+2014,Doctors,Region V,173,3002
+2014,Doctors,Region VI,250,3002
+2014,Doctors,Region VII,257,3002
+2014,Doctors,Region VIII,161,3002
+2014,Doctors,Region IX,92,3002
+2014,Doctors,Region X,101,3002
+2014,Doctors,Region XI,81,3002
+2014,Doctors,Region XII,118,3002
+2014,Doctors,Caraga,82,3002
+2014,Doctors,BARMM,70,3002
+2014,Dentists,NCR,509,1788
+2014,Dentists,CAR,28,1788
+2014,Dentists,Region I,108,1788
+2014,Dentists,Region II,71,1788
+2014,Dentists,Region III,178,1788
+2014,Dentists,Region IV-A,167,1788
+2014,Dentists,MIMAROPA,55,1788
+2014,Dentists,Region V,74,1788
+2014,Dentists,Region VI,125,1788
+2014,Dentists,Region VII,118,1788
+2014,Dentists,Region VIII,88,1788
+2014,Dentists,Region IX,43,1788
+2014,Dentists,Region X,50,1788
+2014,Dentists,Region XI,53,1788
+2014,Dentists,Region XII,60,1788
+2014,Dentists,Caraga,36,1788
+2014,Dentists,BARMM,25,1788
+2014,Nurses,NCR,866,6061
+2014,Nurses,CAR,227,6061
+2014,Nurses,Region I,295,6061
+2014,Nurses,Region II,239,6061
+2014,Nurses,Region III,585,6061
+2014,Nurses,Region IV-A,580,6061
+2014,Nurses,MIMAROPA,165,6061
+2014,Nurses,Region V,271,6061
+2014,Nurses,Region VI,465,6061
+2014,Nurses,Region VII,620,6061
+2014,Nurses,Region VIII,290,6061
+2014,Nurses,Region IX,234,6061
+2014,Nurses,Region X,286,6061
+2014,Nurses,Region XI,126,6061
+2014,Nurses,Region XII,531,6061
+2014,Nurses,Caraga,128,6061
+2014,Nurses,BARMM,153,6061
+2014,Midwives,NCR,1208,17151
+2014,Midwives,CAR,689,17151
+2014,Midwives,Region I,994,17151
+2014,Midwives,Region II,839,17151
+2014,Midwives,Region III,1638,17151
+2014,Midwives,Region IV-A,1489,17151
+2014,Midwives,MIMAROPA,592,17151
+2014,Midwives,Region V,1048,17151
+2014,Midwives,Region VI,1740,17151
+2014,Midwives,Region VII,1577,17151
+2014,Midwives,Region VIII,913,17151
+2014,Midwives,Region IX,671,17151
+2014,Midwives,Region X,901,17151
+2014,Midwives,Region XI,735,17151
+2014,Midwives,Region XII,981,17151
+2014,Midwives,Caraga,611,17151
+2014,Midwives,BARMM,525,17151
+2015,Doctors,NCR,701,3182
+2015,Doctors,CAR,101,3182
+2015,Doctors,Region I,172,3182
+2015,Doctors,Region II,101,3182
+2015,Doctors,Region III,336,3182
+2015,Doctors,Region IV-A,265,3182
+2015,Doctors,MIMAROPA,81,3182
+2015,Doctors,Region V,166,3182
+2015,Doctors,Region VI,251,3182
+2015,Doctors,Region VII,274,3182
+2015,Doctors,Region VIII,167,3182
+2015,Doctors,Region IX,97,3182
+2015,Doctors,Region X,101,3182
+2015,Doctors,Region XI,79,3182
+2015,Doctors,Region XII,119,3182
+2015,Doctors,Caraga,86,3182
+2015,Doctors,BARMM,85,3182
+2015,Dentists,NCR,616,1922
+2015,Dentists,CAR,32,1922
+2015,Dentists,Region I,112,1922
+2015,Dentists,Region II,62,1922
+2015,Dentists,Region III,196,1922
+2015,Dentists,Region IV-A,199,1922
+2015,Dentists,MIMAROPA,52,1922
+2015,Dentists,Region V,95,1922
+2015,Dentists,Region VI,130,1922
+2015,Dentists,Region VII,69,1922
+2015,Dentists,Region VIII,83,1922
+2015,Dentists,Region IX,39,1922
+2015,Dentists,Region X,50,1922
+2015,Dentists,Region XI,57,1922
+2015,Dentists,Region XII,53,1922
+2015,Dentists,Caraga,31,1922
+2015,Dentists,BARMM,46,1922
+2015,Nurses,NCR,1009,6520
+2015,Nurses,CAR,280,6520
+2015,Nurses,Region I,285,6520
+2015,Nurses,Region II,204,6520
+2015,Nurses,Region III,648,6520
+2015,Nurses,Region IV-A,738,6520
+2015,Nurses,MIMAROPA,164,6520
+2015,Nurses,Region V,288,6520
+2015,Nurses,Region VI,443,6520
+2015,Nurses,Region VII,649,6520
+2015,Nurses,Region VIII,555,6520
+2015,Nurses,Region IX,159,6520
+2015,Nurses,Region X,286,6520
+2015,Nurses,Region XI,141,6520
+2015,Nurses,Region XII,387,6520
+2015,Nurses,Caraga,158,6520
+2015,Nurses,BARMM,126,6520
+2015,Midwives,NCR,1230,17649
+2015,Midwives,CAR,672,17649
+2015,Midwives,Region I,1036,17649
+2015,Midwives,Region II,795,17649
+2015,Midwives,Region III,1849,17649
+2015,Midwives,Region IV-A,1814,17649
+2015,Midwives,MIMAROPA,546,17649
+2015,Midwives,Region V,1046,17649
+2015,Midwives,Region VI,1729,17649
+2015,Midwives,Region VII,1747,17649
+2015,Midwives,Region VIII,987,17649
+2015,Midwives,Region IX,528,17649
+2015,Midwives,Region X,901,17649
+2015,Midwives,Region XI,693,17649
+2015,Midwives,Region XII,979,17649
+2015,Midwives,Caraga,497,17649
+2015,Midwives,BARMM,600,17649
+2016,Doctors,NCR,718,3177
+2016,Doctors,CAR,102,3177
+2016,Doctors,Region I,169,3177
+2016,Doctors,Region II,105,3177
+2016,Doctors,Region III,304,3177
+2016,Doctors,Region IV-A,264,3177
+2016,Doctors,MIMAROPA,131,3177
+2016,Doctors,Region V,162,3177
+2016,Doctors,Region VI,262,3177
+2016,Doctors,Region VII,233,3177
+2016,Doctors,Region VIII,159,3177
+2016,Doctors,Region IX,89,3177
+2016,Doctors,Region X,127,3177
+2016,Doctors,Region XI,78,3177
+2016,Doctors,Region XII,121,3177
+2016,Doctors,Caraga,86,3177
+2016,Doctors,BARMM,67,3177
+2016,Dentists,NCR,597,1953
+2016,Dentists,CAR,32,1953
+2016,Dentists,Region I,103,1953
+2016,Dentists,Region II,61,1953
+2016,Dentists,Region III,180,1953
+2016,Dentists,Region IV-A,205,1953
+2016,Dentists,MIMAROPA,57,1953
+2016,Dentists,Region V,81,1953
+2016,Dentists,Region VI,143,1953
+2016,Dentists,Region VII,121,1953
+2016,Dentists,Region VIII,78,1953
+2016,Dentists,Region IX,41,1953
+2016,Dentists,Region X,60,1953
+2016,Dentists,Region XI,58,1953
+2016,Dentists,Region XII,52,1953
+2016,Dentists,Caraga,59,1953
+2016,Dentists,BARMM,25,1953
+2016,Nurses,NCR,1103,6009
+2016,Nurses,CAR,331,6009
+2016,Nurses,Region I,329,6009
+2016,Nurses,Region II,230,6009
+2016,Nurses,Region III,600,6009
+2016,Nurses,Region IV-A,784,6009
+2016,Nurses,MIMAROPA,233,6009
+2016,Nurses,Region V,287,6009
+2016,Nurses,Region VI,465,6009
+2016,Nurses,Region VII,385,6009
+2016,Nurses,Region VIII,219,6009
+2016,Nurses,Region IX,144,6009
+2016,Nurses,Region X,215,6009
+2016,Nurses,Region XI,147,6009
+2016,Nurses,Region XII,289,6009
+2016,Nurses,Caraga,152,6009
+2016,Nurses,BARMM,96,6009
+2016,Midwives,NCR,1248,17200
+2016,Midwives,CAR,716,17200
+2016,Midwives,Region I,1030,17200
+2016,Midwives,Region II,813,17200
+2016,Midwives,Region III,1652,17200
+2016,Midwives,Region IV-A,2016,17200
+2016,Midwives,MIMAROPA,623,17200
+2016,Midwives,Region V,1002,17200
+2016,Midwives,Region VI,1719,17200
+2016,Midwives,Region VII,1481,17200
+2016,Midwives,Region VIII,848,17200
+2016,Midwives,Region IX,483,17200
+2016,Midwives,Region X,982,17200
+2016,Midwives,Region XI,669,17200
+2016,Midwives,Region XII,885,17200
+2016,Midwives,Caraga,628,17200
+2016,Midwives,BARMM,405,17200
+2017,Doctors,NCR,642,3204
+2017,Doctors,CAR,98,3204
+2017,Doctors,Region I,173,3204
+2017,Doctors,Region II,100,3204
+2017,Doctors,Region III,358,3204
+2017,Doctors,Region IV-A,350,3204
+2017,Doctors,MIMAROPA,88,3204
+2017,Doctors,Region V,165,3204
+2017,Doctors,Region VI,267,3204
+2017,Doctors,Region VII,211,3204
+2017,Doctors,Region VIII,166,3204
+2017,Doctors,Region IX,94,3204
+2017,Doctors,Region X,132,3204
+2017,Doctors,Region XI,94,3204
+2017,Doctors,Region XII,120,3204
+2017,Doctors,Caraga,68,3204
+2017,Doctors,BARMM,78,3204
+2017,Dentists,NCR,501,1988
+2017,Dentists,CAR,29,1988
+2017,Dentists,Region I,94,1988
+2017,Dentists,Region II,64,1988
+2017,Dentists,Region III,209,1988
+2017,Dentists,Region IV-A,232,1988
+2017,Dentists,MIMAROPA,52,1988
+2017,Dentists,Region V,126,1988
+2017,Dentists,Region VI,140,1988
+2017,Dentists,Region VII,126,1988
+2017,Dentists,Region VIII,94,1988
+2017,Dentists,Region IX,51,1988
+2017,Dentists,Region X,71,1988
+2017,Dentists,Region XI,76,1988
+2017,Dentists,Region XII,52,1988
+2017,Dentists,Caraga,26,1988
+2017,Dentists,BARMM,45,1988
+2017,Nurses,NCR,1014,6156
+2017,Nurses,CAR,323,6156
+2017,Nurses,Region I,408,6156
+2017,Nurses,Region II,253,6156
+2017,Nurses,Region III,538,6156
+2017,Nurses,Region IV-A,745,6156
+2017,Nurses,MIMAROPA,161,6156
+2017,Nurses,Region V,324,6156
+2017,Nurses,Region VI,595,6156
+2017,Nurses,Region VII,444,6156
+2017,Nurses,Region VIII,224,6156
+2017,Nurses,Region IX,198,6156
+2017,Nurses,Region X,281,6156
+2017,Nurses,Region XI,146,6156
+2017,Nurses,Region XII,250,6156
+2017,Nurses,Caraga,99,6156
+2017,Nurses,BARMM,153,6156
+2017,Midwives,NCR,1193,17339
+2017,Midwives,CAR,640,17339
+2017,Midwives,Region I,1072,17339
+2017,Midwives,Region II,801,17339
+2017,Midwives,Region III,1883,17339
+2017,Midwives,Region IV-A,1728,17339
+2017,Midwives,MIMAROPA,625,17339
+2017,Midwives,Region V,1000,17339
+2017,Midwives,Region VI,1724,17339
+2017,Midwives,Region VII,1529,17339
+2017,Midwives,Region VIII,845,17339
+2017,Midwives,Region IX,646,17339
+2017,Midwives,Region X,1046,17339
+2017,Midwives,Region XI,720,17339
+2017,Midwives,Region XII,920,17339
+2017,Midwives,Caraga,413,17339
+2017,Midwives,BARMM,554,17339
+2018,Doctors,NCR,657,3131
+2018,Doctors,CAR,93,3131
+2018,Doctors,Region I,187,3131
+2018,Doctors,Region II,103,3131
+2018,Doctors,Region III,306,3131
+2018,Doctors,Region IV-A,314,3131
+2018,Doctors,MIMAROPA,90,3131
+2018,Doctors,Region V,149,3131
+2018,Doctors,Region VI,263,3131
+2018,Doctors,Region VII,248,3131
+2018,Doctors,Region VIII,164,3131
+2018,Doctors,Region IX,93,3131
+2018,Doctors,Region X,122,3131
+2018,Doctors,Region XI,78,3131
+2018,Doctors,Region XII,121,3131
+2018,Doctors,Caraga,67,3131
+2018,Doctors,BARMM,76,3131
+2018,Dentists,NCR,515,1875
+2018,Dentists,CAR,29,1875
+2018,Dentists,Region I,119,1875
+2018,Dentists,Region II,60,1875
+2018,Dentists,Region III,177,1875
+2018,Dentists,Region IV-A,190,1875
+2018,Dentists,MIMAROPA,54,1875
+2018,Dentists,Region V,95,1875
+2018,Dentists,Region VI,139,1875
+2018,Dentists,Region VII,135,1875
+2018,Dentists,Region VIII,81,1875
+2018,Dentists,Region IX,41,1875
+2018,Dentists,Region X,66,1875
+2018,Dentists,Region XI,61,1875
+2018,Dentists,Region XII,51,1875
+2018,Dentists,Caraga,17,1875
+2018,Dentists,BARMM,45,1875
+2018,Nurses,NCR,1013,5975
+2018,Nurses,CAR,161,5975
+2018,Nurses,Region I,434,5975
+2018,Nurses,Region II,227,5975
+2018,Nurses,Region III,561,5975
+2018,Nurses,Region IV-A,715,5975
+2018,Nurses,MIMAROPA,201,5975
+2018,Nurses,Region V,336,5975
+2018,Nurses,Region VI,439,5975
+2018,Nurses,Region VII,504,5975
+2018,Nurses,Region VIII,286,5975
+2018,Nurses,Region IX,209,5975
+2018,Nurses,Region X,216,5975
+2018,Nurses,Region XI,152,5975
+2018,Nurses,Region XII,286,5975
+2018,Nurses,Caraga,99,5975
+2018,Nurses,BARMM,136,5975
+2018,Midwives,NCR,1217,17112
+2018,Midwives,CAR,683,17112
+2018,Midwives,Region I,1191,17112
+2018,Midwives,Region II,842,17112
+2018,Midwives,Region III,1518,17112
+2018,Midwives,Region IV-A,1697,17112
+2018,Midwives,MIMAROPA,585,17112
+2018,Midwives,Region V,1006,17112
+2018,Midwives,Region VI,1656,17112
+2018,Midwives,Region VII,1700,17112
+2018,Midwives,Region VIII,922,17112
+2018,Midwives,Region IX,662,17112
+2018,Midwives,Region X,970,17112
+2018,Midwives,Region XI,670,17112
+2018,Midwives,Region XII,838,17112
+2018,Midwives,Caraga,413,17112
+2018,Midwives,BARMM,542,17112
+2019,Doctors,NCR,660,3001
+2019,Doctors,CAR,94,3001
+2019,Doctors,Region I,187,3001
+2019,Doctors,Region II,116,3001
+2019,Doctors,Region III,299,3001
+2019,Doctors,Region IV-A,234,3001
+2019,Doctors,MIMAROPA,37,3001
+2019,Doctors,Region V,118,3001
+2019,Doctors,Region VI,296,3001
+2019,Doctors,Region VII,253,3001
+2019,Doctors,Region VIII,182,3001
+2019,Doctors,Region IX,113,3001
+2019,Doctors,Region X,40,3001
+2019,Doctors,Region XI,85,3001
+2019,Doctors,Region XII,122,3001
+2019,Doctors,Caraga,88,3001
+2019,Doctors,BARMM,77,3001
+2019,Dentists,NCR,525,1772
+2019,Dentists,CAR,39,1772
+2019,Dentists,Region I,117,1772
+2019,Dentists,Region II,66,1772
+2019,Dentists,Region III,165,1772
+2019,Dentists,Region IV-A,163,1772
+2019,Dentists,MIMAROPA,14,1772
+2019,Dentists,Region V,69,1772
+2019,Dentists,Region VI,145,1772
+2019,Dentists,Region VII,138,1772
+2019,Dentists,Region VIII,116,1772
+2019,Dentists,Region IX,26,1772
+2019,Dentists,Region X,17,1772
+2019,Dentists,Region XI,69,1772
+2019,Dentists,Region XII,56,1772
+2019,Dentists,Caraga,45,1772
+2019,Dentists,BARMM,2,1772
+2019,Nurses,NCR,1042,15111
+2019,Nurses,CAR,673,15111
+2019,Nurses,Region I,422,15111
+2019,Nurses,Region II,1339,15111
+2019,Nurses,Region III,544,15111
+2019,Nurses,Region IV-A,633,15111
+2019,Nurses,MIMAROPA,163,15111
+2019,Nurses,Region V,756,15111
+2019,Nurses,Region VI,1083,15111
+2019,Nurses,Region VII,1830,15111
+2019,Nurses,Region VIII,2042,15111
+2019,Nurses,Region IX,1078,15111
+2019,Nurses,Region X,126,15111
+2019,Nurses,Region XI,960,15111
+2019,Nurses,Region XII,1279,15111
+2019,Nurses,Caraga,1031,15111
+2019,Nurses,BARMM,110,15111
+2019,Midwives,NCR,1175,17884
+2019,Midwives,CAR,805,17884
+2019,Midwives,Region I,1191,17884
+2019,Midwives,Region II,1083,17884
+2019,Midwives,Region III,1458,17884
+2019,Midwives,Region IV-A,1285,17884
+2019,Midwives,MIMAROPA,268,17884
+2019,Midwives,Region V,813,17884
+2019,Midwives,Region VI,1890,17884
+2019,Midwives,Region VII,1918,17884
+2019,Midwives,Region VIII,1242,17884
+2019,Midwives,Region IX,991,17884
+2019,Midwives,Region X,353,17884
+2019,Midwives,Region XI,948,17884
+2019,Midwives,Region XII,1273,17884
+2019,Midwives,Caraga,772,17884
+2019,Midwives,BARMM,419,17884
+2020,Doctors,NCR,759,3351
+2020,Doctors,CAR,110,3351
+2020,Doctors,Region I,51,3351
+2020,Doctors,Region II,132,3351
+2020,Doctors,Region III,296,3351
+2020,Doctors,Region IV-A,286,3351
+2020,Doctors,MIMAROPA,114,3351
+2020,Doctors,Region V,177,3351
+2020,Doctors,Region VI,315,3351
+2020,Doctors,Region VII,197,3351
+2020,Doctors,Region VIII,184,3351
+2020,Doctors,Region IX,113,3351
+2020,Doctors,Region X,175,3351
+2020,Doctors,Region XI,97,3351
+2020,Doctors,Region XII,152,3351
+2020,Doctors,Caraga,93,3351
+2020,Doctors,BARMM,100,3351
+2020,Dentists,NCR,667,1909
+2020,Dentists,CAR,41,1909
+2020,Dentists,Region I,27,1909
+2020,Dentists,Region II,71,1909
+2020,Dentists,Region III,169,1909
+2020,Dentists,Region IV-A,178,1909
+2020,Dentists,MIMAROPA,53,1909
+2020,Dentists,Region V,91,1909
+2020,Dentists,Region VI,138,1909
+2020,Dentists,Region VII,88,1909
+2020,Dentists,Region VIII,98,1909
+2020,Dentists,Region IX,26,1909
+2020,Dentists,Region X,67,1909
+2020,Dentists,Region XI,66,1909
+2020,Dentists,Region XII,55,1909
+2020,Dentists,Caraga,51,1909
+2020,Dentists,BARMM,23,1909
+2020,Nurses,NCR,1520,20946
+2020,Nurses,CAR,795,20946
+2020,Nurses,Region I,333,20946
+2020,Nurses,Region II,1214,20946
+2020,Nurses,Region III,958,20946
+2020,Nurses,Region IV-A,2124,20946
+2020,Nurses,MIMAROPA,409,20946
+2020,Nurses,Region V,1609,20946
+2020,Nurses,Region VI,1241,20946
+2020,Nurses,Region VII,1608,20946
+2020,Nurses,Region VIII,1961,20946
+2020,Nurses,Region IX,1078,20946
+2020,Nurses,Region X,1371,20946
+2020,Nurses,Region XI,969,20946
+2020,Nurses,Region XII,1425,20946
+2020,Nurses,Caraga,950,20946
+2020,Nurses,BARMM,1381,20946
+2020,Midwives,NCR,1272,20562
+2020,Midwives,CAR,808,20562
+2020,Midwives,Region I,237,20562
+2020,Midwives,Region II,1166,20562
+2020,Midwives,Region III,1479,20562
+2020,Midwives,Region IV-A,1733,20562
+2020,Midwives,MIMAROPA,679,20562
+2020,Midwives,Region V,1454,20562
+2020,Midwives,Region VI,2011,20562
+2020,Midwives,Region VII,1330,20562
+2020,Midwives,Region VIII,1314,20562
+2020,Midwives,Region IX,991,20562
+2020,Midwives,Region X,1846,20562
+2020,Midwives,Region XI,959,20562
+2020,Midwives,Region XII,1334,20562
+2020,Midwives,Caraga,724,20562
+2020,Midwives,BARMM,1225,20562
+2021,Doctors,NCR,1053,4046
+2021,Doctors,CAR,118,4046
+2021,Doctors,Region I,204,4046
+2021,Doctors,Region II,158,4046
+2021,Doctors,Region III,316,4046
+2021,Doctors,Region IV-A,335,4046
+2021,Doctors,MIMAROPA,280,4046
+2021,Doctors,Region V,179,4046
+2021,Doctors,Region VI,330,4046
+2021,Doctors,Region VII,268,4046
+2021,Doctors,Region VIII,186,4046
+2021,Doctors,Region IX,113,4046
+2021,Doctors,Region X,162,4046
+2021,Doctors,Region XI,97,4046
+2021,Doctors,Region XII,60,4046
+2021,Doctors,Caraga,93,4046
+2021,Doctors,BARMM,94,4046
+2021,Dentists,NCR,598,1993
+2021,Dentists,CAR,32,1993
+2021,Dentists,Region I,112,1993
+2021,Dentists,Region II,90,1993
+2021,Dentists,Region III,185,1993
+2021,Dentists,Region IV-A,222,1993
+2021,Dentists,MIMAROPA,91,1993
+2021,Dentists,Region V,82,1993
+2021,Dentists,Region VI,123,1993
+2021,Dentists,Region VII,117,1993
+2021,Dentists,Region VIII,98,1993
+2021,Dentists,Region IX,33,1993
+2021,Dentists,Region X,56,1993
+2021,Dentists,Region XI,66,1993
+2021,Dentists,Region XII,26,1993
+2021,Dentists,Caraga,51,1993
+2021,Dentists,BARMM,11,1993
+2021,Nurses,NCR,2044,22713
+2021,Nurses,CAR,767,22713
+2021,Nurses,Region I,1387,22713
+2021,Nurses,Region II,1463,22713
+2021,Nurses,Region III,1320,22713
+2021,Nurses,Region IV-A,2397,22713
+2021,Nurses,MIMAROPA,922,22713
+2021,Nurses,Region V,1545,22713
+2021,Nurses,Region VI,1243,22713
+2021,Nurses,Region VII,1635,22713
+2021,Nurses,Region VIII,1873,22713
+2021,Nurses,Region IX,1112,22713
+2021,Nurses,Region X,937,22713
+2021,Nurses,Region XI,969,22713
+2021,Nurses,Region XII,638,22713
+2021,Nurses,Caraga,950,22713
+2021,Nurses,BARMM,1511,22713
+2021,Midwives,NCR,1309,21561
+2021,Midwives,CAR,814,21561
+2021,Midwives,Region I,1180,21561
+2021,Midwives,Region II,1176,21561
+2021,Midwives,Region III,1478,21561
+2021,Midwives,Region IV-A,1901,21561
+2021,Midwives,MIMAROPA,899,21561
+2021,Midwives,Region V,1319,21561
+2021,Midwives,Region VI,2015,21561
+2021,Midwives,Region VII,1719,21561
+2021,Midwives,Region VIII,1075,21561
+2021,Midwives,Region IX,867,21561
+2021,Midwives,Region X,1155,21561
+2021,Midwives,Region XI,959,21561
+2021,Midwives,Region XII,683,21561
+2021,Midwives,Caraga,724,21561
+2021,Midwives,BARMM,2288,21561
+2022,Doctors,NCR,923,4289
+2022,Doctors,CAR,109,4289
+2022,Doctors,Region I,224,4289
+2022,Doctors,Region II,150,4289
+2022,Doctors,Region III,359,4289
+2022,Doctors,Region IV-A,455,4289
+2022,Doctors,MIMAROPA,134,4289
+2022,Doctors,Region V,172,4289
+2022,Doctors,Region VI,388,4289
+2022,Doctors,Region VII,309,4289
+2022,Doctors,Region VIII,205,4289
+2022,Doctors,Region IX,108,4289
+2022,Doctors,Region X,192,4289
+2022,Doctors,Region XI,134,4289
+2022,Doctors,Region XII,197,4289
+2022,Doctors,Caraga,108,4289
+2022,Doctors,BARMM,122,4289
+2022,Dentists,NCR,571,1936
+2022,Dentists,CAR,40,1936
+2022,Dentists,Region I,84,1936
+2022,Dentists,Region II,65,1936
+2022,Dentists,Region III,192,1936
+2022,Dentists,Region IV-A,188,1936
+2022,Dentists,MIMAROPA,56,1936
+2022,Dentists,Region V,81,1936
+2022,Dentists,Region VI,137,1936
+2022,Dentists,Region VII,109,1936
+2022,Dentists,Region VIII,76,1936
+2022,Dentists,Region IX,33,1936
+2022,Dentists,Region X,62,1936
+2022,Dentists,Region XI,76,1936
+2022,Dentists,Region XII,49,1936
+2022,Dentists,Caraga,55,1936
+2022,Dentists,BARMM,62,1936
+2022,Nurses,NCR,2002,22719
+2022,Nurses,CAR,652,22719
+2022,Nurses,Region I,1173,22719
+2022,Nurses,Region II,1178,22719
+2022,Nurses,Region III,1964,22719
+2022,Nurses,Region IV-A,2244,22719
+2022,Nurses,MIMAROPA,641,22719
+2022,Nurses,Region V,1542,22719
+2022,Nurses,Region VI,1471,22719
+2022,Nurses,Region VII,1745,22719
+2022,Nurses,Region VIII,1806,22719
+2022,Nurses,Region IX,916,22719
+2022,Nurses,Region X,1241,22719
+2022,Nurses,Region XI,888,22719
+2022,Nurses,Region XII,1337,22719
+2022,Nurses,Caraga,1141,22719
+2022,Nurses,BARMM,778,22719
+2022,Midwives,NCR,1268,21990
+2022,Midwives,CAR,877,21990
+2022,Midwives,Region I,1154,21990
+2022,Midwives,Region II,1186,21990
+2022,Midwives,Region III,1767,21990
+2022,Midwives,Region IV-A,1784,21990
+2022,Midwives,MIMAROPA,864,21990
+2022,Midwives,Region V,1417,21990
+2022,Midwives,Region VI,2111,21990
+2022,Midwives,Region VII,1790,21990
+2022,Midwives,Region VIII,1402,21990
+2022,Midwives,Region IX,816,21990
+2022,Midwives,Region X,1400,21990
+2022,Midwives,Region XI,844,21990
+2022,Midwives,Region XII,1437,21990
+2022,Midwives,Caraga,729,21990
+2022,Midwives,BARMM,1144,21990
+2023,Doctors,NCR,971,4416
+2023,Doctors,CAR,115,4416
+2023,Doctors,Region I,222,4416
+2023,Doctors,Region II,182,4416
+2023,Doctors,Region III,400,4416
+2023,Doctors,Region IV-A,448,4416
+2023,Doctors,MIMAROPA,176,4416
+2023,Doctors,Region V,195,4416
+2023,Doctors,Region VI,391,4416
+2023,Doctors,Region VII,312,4416
+2023,Doctors,Region VIII,203,4416
+2023,Doctors,Region IX,100,4416
+2023,Doctors,Region X,168,4416
+2023,Doctors,Region XI,134,4416
+2023,Doctors,Region XII,184,4416
+2023,Doctors,Caraga,113,4416
+2023,Doctors,BARMM,102,4416
+2023,Dentists,NCR,565,1889
+2023,Dentists,CAR,55,1889
+2023,Dentists,Region I,91,1889
+2023,Dentists,Region II,60,1889
+2023,Dentists,Region III,194,1889
+2023,Dentists,Region IV-A,206,1889
+2023,Dentists,MIMAROPA,61,1889
+2023,Dentists,Region V,78,1889
+2023,Dentists,Region VI,129,1889
+2023,Dentists,Region VII,104,1889
+2023,Dentists,Region VIII,55,1889
+2023,Dentists,Region IX,39,1889
+2023,Dentists,Region X,47,1889
+2023,Dentists,Region XI,76,1889
+2023,Dentists,Region XII,45,1889
+2023,Dentists,Caraga,49,1889
+2023,Dentists,BARMM,35,1889
+2023,Nurses,NCR,1747,19042
+2023,Nurses,CAR,727,19042
+2023,Nurses,Region I,929,19042
+2023,Nurses,Region II,741,19042
+2023,Nurses,Region III,1601,19042
+2023,Nurses,Region IV-A,2082,19042
+2023,Nurses,MIMAROPA,694,19042
+2023,Nurses,Region V,1448,19042
+2023,Nurses,Region VI,1275,19042
+2023,Nurses,Region VII,1288,19042
+2023,Nurses,Region VIII,1088,19042
+2023,Nurses,Region IX,882,19042
+2023,Nurses,Region X,835,19042
+2023,Nurses,Region XI,888,19042
+2023,Nurses,Region XII,831,19042
+2023,Nurses,Caraga,992,19042
+2023,Nurses,BARMM,994,19042
+2023,Midwives,NCR,1260,22394
+2023,Midwives,CAR,887,22394
+2023,Midwives,Region I,1445,22394
+2023,Midwives,Region II,1130,22394
+2023,Midwives,Region III,1831,22394
+2023,Midwives,Region IV-A,1937,22394
+2023,Midwives,MIMAROPA,980,22394
+2023,Midwives,Region V,1393,22394
+2023,Midwives,Region VI,2166,22394
+2023,Midwives,Region VII,1708,22394
+2023,Midwives,Region VIII,1382,22394
+2023,Midwives,Region IX,925,22394
+2023,Midwives,Region X,1037,22394
+2023,Midwives,Region XI,844,22394
+2023,Midwives,Region XII,1378,22394
+2023,Midwives,Caraga,819,22394
+2023,Midwives,BARMM,1272,22394

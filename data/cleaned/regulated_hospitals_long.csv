@@ -1,0 +1,256 @@
+Year,Type,Region,Count
+2020,Total,NCR - National Capital Region,160
+2020,Government,NCR - National Capital Region,48
+2020,Private,NCR - National Capital Region,112
+2021,Total,NCR - National Capital Region,159
+2021,Government,NCR - National Capital Region,48
+2021,Private,NCR - National Capital Region,111
+2022,Total,NCR - National Capital Region,160
+2022,Government,NCR - National Capital Region,49
+2022,Private,NCR - National Capital Region,111
+2023,Total,NCR - National Capital Region,157
+2023,Government,NCR - National Capital Region,49
+2023,Private,NCR - National Capital Region,108
+2024,Total,NCR - National Capital Region,155
+2024,Government,NCR - National Capital Region,49
+2024,Private,NCR - National Capital Region,106
+2020,Total,Cordillera Administrative Region,28
+2020,Government,Cordillera Administrative Region,14
+2020,Private,Cordillera Administrative Region,14
+2021,Total,Cordillera Administrative Region,28
+2021,Government,Cordillera Administrative Region,14
+2021,Private,Cordillera Administrative Region,14
+2022,Total,Cordillera Administrative Region,28
+2022,Government,Cordillera Administrative Region,14
+2022,Private,Cordillera Administrative Region,14
+2023,Total,Cordillera Administrative Region,28
+2023,Government,Cordillera Administrative Region,14
+2023,Private,Cordillera Administrative Region,14
+2024,Total,Cordillera Administrative Region,30
+2024,Government,Cordillera Administrative Region,16
+2024,Private,Cordillera Administrative Region,14
+2020,Total,Region I - Ilocos Region,79
+2020,Government,Region I - Ilocos Region,34
+2020,Private,Region I - Ilocos Region,45
+2021,Total,Region I - Ilocos Region,80
+2021,Government,Region I - Ilocos Region,34
+2021,Private,Region I - Ilocos Region,46
+2022,Total,Region I - Ilocos Region,77
+2022,Government,Region I - Ilocos Region,32
+2022,Private,Region I - Ilocos Region,45
+2023,Total,Region I - Ilocos Region,81
+2023,Government,Region I - Ilocos Region,35
+2023,Private,Region I - Ilocos Region,46
+2024,Total,Region I - Ilocos Region,84
+2024,Government,Region I - Ilocos Region,36
+2024,Private,Region I - Ilocos Region,48
+2020,Total,Region II - Cagayan Valley,64
+2020,Government,Region II - Cagayan Valley,24
+2020,Private,Region II - Cagayan Valley,40
+2021,Total,Region II - Cagayan Valley,66
+2021,Government,Region II - Cagayan Valley,25
+2021,Private,Region II - Cagayan Valley,41
+2022,Total,Region II - Cagayan Valley,66
+2022,Government,Region II - Cagayan Valley,25
+2022,Private,Region II - Cagayan Valley,41
+2023,Total,Region II - Cagayan Valley,66
+2023,Government,Region II - Cagayan Valley,24
+2023,Private,Region II - Cagayan Valley,42
+2024,Total,Region II - Cagayan Valley,67
+2024,Government,Region II - Cagayan Valley,25
+2024,Private,Region II - Cagayan Valley,42
+2020,Total,Region III - Central Luzon,173
+2020,Government,Region III - Central Luzon,50
+2020,Private,Region III - Central Luzon,123
+2021,Total,Region III - Central Luzon,175
+2021,Government,Region III - Central Luzon,53
+2021,Private,Region III - Central Luzon,122
+2022,Total,Region III - Central Luzon,173
+2022,Government,Region III - Central Luzon,52
+2022,Private,Region III - Central Luzon,121
+2023,Total,Region III - Central Luzon,184
+2023,Government,Region III - Central Luzon,58
+2023,Private,Region III - Central Luzon,126
+2024,Total,Region III - Central Luzon,183
+2024,Government,Region III - Central Luzon,58
+2024,Private,Region III - Central Luzon,125
+2020,Total,Region IV-A CALABARZON,228
+2020,Government,Region IV-A CALABARZON,56
+2020,Private,Region IV-A CALABARZON,172
+2021,Total,Region IV-A CALABARZON,225
+2021,Government,Region IV-A CALABARZON,57
+2021,Private,Region IV-A CALABARZON,168
+2022,Total,Region IV-A CALABARZON,215
+2022,Government,Region IV-A CALABARZON,52
+2022,Private,Region IV-A CALABARZON,163
+2023,Total,Region IV-A CALABARZON,231
+2023,Government,Region IV-A CALABARZON,56
+2023,Private,Region IV-A CALABARZON,175
+2024,Total,Region IV-A CALABARZON,224
+2024,Government,Region IV-A CALABARZON,56
+2024,Private,Region IV-A CALABARZON,168
+2020,Total,MIMAROPA Region,28
+2020,Government,MIMAROPA Region,14
+2020,Private,MIMAROPA Region,14
+2021,Total,MIMAROPA Region,30
+2021,Government,MIMAROPA Region,16
+2021,Private,MIMAROPA Region,14
+2022,Total,MIMAROPA Region,27
+2022,Government,MIMAROPA Region,16
+2022,Private,MIMAROPA Region,11
+2023,Total,MIMAROPA Region,31
+2023,Government,MIMAROPA Region,16
+2023,Private,MIMAROPA Region,15
+2024,Total,MIMAROPA Region,32
+2024,Government,MIMAROPA Region,16
+2024,Private,MIMAROPA Region,16
+2020,Total,Region V - Bicol Region,57
+2020,Government,Region V - Bicol Region,22
+2020,Private,Region V - Bicol Region,35
+2021,Total,Region V - Bicol Region,54
+2021,Government,Region V - Bicol Region,22
+2021,Private,Region V - Bicol Region,32
+2022,Total,Region V - Bicol Region,55
+2022,Government,Region V - Bicol Region,22
+2022,Private,Region V - Bicol Region,33
+2023,Total,Region V - Bicol Region,55
+2023,Government,Region V - Bicol Region,22
+2023,Private,Region V - Bicol Region,33
+2024,Total,Region V - Bicol Region,56
+2024,Government,Region V - Bicol Region,22
+2024,Private,Region V - Bicol Region,34
+2020,Total,Region VI - Western Visayas,66
+2020,Government,Region VI - Western Visayas,35
+2020,Private,Region VI - Western Visayas,31
+2021,Total,Region VI - Western Visayas,65
+2021,Government,Region VI - Western Visayas,35
+2021,Private,Region VI - Western Visayas,30
+2022,Total,Region VI - Western Visayas,65
+2022,Government,Region VI - Western Visayas,35
+2022,Private,Region VI - Western Visayas,30
+2023,Total,Region VI - Western Visayas,65
+2023,Government,Region VI - Western Visayas,35
+2023,Private,Region VI - Western Visayas,30
+2024,Total,Region VI - Western Visayas,68
+2024,Government,Region VI - Western Visayas,37
+2024,Private,Region VI - Western Visayas,31
+2020,Total,Region VII - Central Visayas,59
+2020,Government,Region VII - Central Visayas,21
+2020,Private,Region VII - Central Visayas,38
+2021,Total,Region VII - Central Visayas,61
+2021,Government,Region VII - Central Visayas,22
+2021,Private,Region VII - Central Visayas,39
+2022,Total,Region VII - Central Visayas,60
+2022,Government,Region VII - Central Visayas,22
+2022,Private,Region VII - Central Visayas,38
+2023,Total,Region VII - Central Visayas,56
+2023,Government,Region VII - Central Visayas,22
+2023,Private,Region VII - Central Visayas,34
+2024,Total,Region VII - Central Visayas,56
+2024,Government,Region VII - Central Visayas,22
+2024,Private,Region VII - Central Visayas,34
+2020,Total,Region VIII - Eastern Visayas,51
+2020,Government,Region VIII - Eastern Visayas,23
+2020,Private,Region VIII - Eastern Visayas,28
+2021,Total,Region VIII - Eastern Visayas,50
+2021,Government,Region VIII - Eastern Visayas,23
+2021,Private,Region VIII - Eastern Visayas,27
+2022,Total,Region VIII - Eastern Visayas,52
+2022,Government,Region VIII - Eastern Visayas,24
+2022,Private,Region VIII - Eastern Visayas,28
+2023,Total,Region VIII - Eastern Visayas,48
+2023,Government,Region VIII - Eastern Visayas,21
+2023,Private,Region VIII - Eastern Visayas,27
+2024,Total,Region VIII - Eastern Visayas,49
+2024,Government,Region VIII - Eastern Visayas,21
+2024,Private,Region VIII - Eastern Visayas,28
+2020,Total,Region IX - Zamboanga Peninsula,40
+2020,Government,Region IX - Zamboanga Peninsula,10
+2020,Private,Region IX - Zamboanga Peninsula,30
+2021,Total,Region IX - Zamboanga Peninsula,42
+2021,Government,Region IX - Zamboanga Peninsula,12
+2021,Private,Region IX - Zamboanga Peninsula,30
+2022,Total,Region IX - Zamboanga Peninsula,42
+2022,Government,Region IX - Zamboanga Peninsula,12
+2022,Private,Region IX - Zamboanga Peninsula,30
+2023,Total,Region IX - Zamboanga Peninsula,39
+2023,Government,Region IX - Zamboanga Peninsula,12
+2023,Private,Region IX - Zamboanga Peninsula,27
+2024,Total,Region IX - Zamboanga Peninsula,40
+2024,Government,Region IX - Zamboanga Peninsula,12
+2024,Private,Region IX - Zamboanga Peninsula,28
+2020,Total,Region X - Northern Mindanao,74
+2020,Government,Region X - Northern Mindanao,22
+2020,Private,Region X - Northern Mindanao,52
+2021,Total,Region X - Northern Mindanao,74
+2021,Government,Region X - Northern Mindanao,22
+2021,Private,Region X - Northern Mindanao,52
+2022,Total,Region X - Northern Mindanao,74
+2022,Government,Region X - Northern Mindanao,22
+2022,Private,Region X - Northern Mindanao,52
+2023,Total,Region X - Northern Mindanao,75
+2023,Government,Region X - Northern Mindanao,23
+2023,Private,Region X - Northern Mindanao,52
+2024,Total,Region X - Northern Mindanao,76
+2024,Government,Region X - Northern Mindanao,23
+2024,Private,Region X - Northern Mindanao,53
+2020,Total,Region XI - Davao Region,60
+2020,Government,Region XI - Davao Region,12
+2020,Private,Region XI - Davao Region,48
+2021,Total,Region XI - Davao Region,59
+2021,Government,Region XI - Davao Region,12
+2021,Private,Region XI - Davao Region,47
+2022,Total,Region XI - Davao Region,60
+2022,Government,Region XI - Davao Region,12
+2022,Private,Region XI - Davao Region,48
+2023,Total,Region XI - Davao Region,62
+2023,Government,Region XI - Davao Region,12
+2023,Private,Region XI - Davao Region,50
+2024,Total,Region XI - Davao Region,62
+2024,Government,Region XI - Davao Region,13
+2024,Private,Region XI - Davao Region,49
+2020,Total,Region XII - SOCCSKSARGEN,70
+2020,Government,Region XII - SOCCSKSARGEN,13
+2020,Private,Region XII - SOCCSKSARGEN,57
+2021,Total,Region XII - SOCCSKSARGEN,74
+2021,Government,Region XII - SOCCSKSARGEN,15
+2021,Private,Region XII - SOCCSKSARGEN,59
+2022,Total,Region XII - SOCCSKSARGEN,81
+2022,Government,Region XII - SOCCSKSARGEN,17
+2022,Private,Region XII - SOCCSKSARGEN,64
+2023,Total,Region XII - SOCCSKSARGEN,78
+2023,Government,Region XII - SOCCSKSARGEN,17
+2023,Private,Region XII - SOCCSKSARGEN,61
+2024,Total,Region XII - SOCCSKSARGEN,79
+2024,Government,Region XII - SOCCSKSARGEN,19
+2024,Private,Region XII - SOCCSKSARGEN,60
+2020,Total,Region XIII - Caraga,22
+2020,Government,Region XIII - Caraga,12
+2020,Private,Region XIII - Caraga,10
+2021,Total,Region XIII - Caraga,23
+2021,Government,Region XIII - Caraga,12
+2021,Private,Region XIII - Caraga,11
+2022,Total,Region XIII - Caraga,23
+2022,Government,Region XIII - Caraga,12
+2022,Private,Region XIII - Caraga,11
+2023,Total,Region XIII - Caraga,25
+2023,Government,Region XIII - Caraga,13
+2023,Private,Region XIII - Caraga,12
+2024,Total,Region XIII - Caraga,25
+2024,Government,Region XIII - Caraga,14
+2024,Private,Region XIII - Caraga,11
+2020,Total,BARMM,24
+2020,Government,BARMM,18
+2020,Private,BARMM,6
+2021,Total,BARMM,24
+2021,Government,BARMM,18
+2021,Private,BARMM,6
+2022,Total,BARMM,26
+2022,Government,BARMM,16
+2022,Private,BARMM,10
+2023,Total,BARMM,26
+2023,Government,BARMM,16
+2023,Private,BARMM,10
+2024,Total,BARMM,26
+2024,Government,BARMM,17
+2024,Private,BARMM,9

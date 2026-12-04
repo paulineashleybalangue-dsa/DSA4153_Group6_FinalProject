@@ -39,3 +39,9 @@ dist/
 .env
 .env.*
 !.env.example
+
+# macOS metadata
+.DS_Store
+
+# Duplicate acquired raw data
+outputs/acquired_raw/

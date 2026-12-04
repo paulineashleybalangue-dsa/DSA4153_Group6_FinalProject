@@ -20,7 +20,7 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
     if set(hospitals["Year"].unique()) != set(range(2020, 2025)):
         issues.append("Hospital year coverage differs from 2020-2024.")
 
-           # Regional totals vs national totals in practitioner source.
+    # Regional totals vs national totals in practitioner source.
     pcheck = practitioners.groupby(["Year","Medical Practitioners"]).agg(
         Regional_Sum=("Count","sum"), National_Total=("National Total","first")).reset_index()
     pcheck["Matches"] = pcheck["Regional_Sum"] == pcheck["National_Total"]
@@ -32,7 +32,7 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
     for _, r in wide.loc[~wide.Matches].iterrows():
         issues.append(f"Hospital type mismatch: {r['Year']} {r['Region']}")
 
-        # Compare parsed raw results with cleaned reference files, without replacing raw values.
+    # Compare parsed raw results with cleaned reference files, without replacing raw values.
     cleaned_dir = Path(cleaned_dir)
     ref_h = pd.read_csv(cleaned_dir / "T9_18_cleaned.csv")
     ref_p = pd.read_csv(cleaned_dir / "T9_14_cleaned.csv")
@@ -62,8 +62,11 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
             if int(match.iloc[0][col]) != int(r.Count):
                 mismatch_count += 1
     if mismatch_count:
-        issues.append(f"Raw-to-cleaned reference differences: {mismatch_count} cell(s). Raw values retained.")
-        status = "PASS" if not issues else "REVIEW"
+        issues.append(
+            f"Raw-to-cleaned reference differences: {mismatch_count} cell(s). Raw values retained."
+        )
+
+    status = "PASS" if not issues else "REVIEW"
     summary = [
         f"Validation status: {status}",
         f"Practitioner rows: {len(practitioners)}",
@@ -74,7 +77,7 @@ def validate(practitioners, hospitals, cleaned_dir, report_dir):
         "Notes: Raw CSV files are the processing source; cleaned CSV files are comparison references only.",
         "Issues: " + ("; ".join(issues) if issues else "None")
     ]
-    (report_dir / "validation_report.txt").write_text("\\n".join(summary), encoding="utf-8")
+    (report_dir / "validation_report.txt").write_text("\n".join(summary), encoding="utf-8")
     pcheck.to_csv(report_dir / "practitioner_total_checks.csv", index=False)
     wide.to_csv(report_dir / "hospital_type_checks.csv", index=False)
     return {"status": status, "issues": issues, "reference_mismatches": mismatch_count}

@@ -1,0 +1,171 @@
+Year,Type,Region,Count
+2020,Government,BARMM,18
+2020,Government,Cordillera Administrative Region,14
+2020,Government,MIMAROPA Region,14
+2020,Government,NCR - National Capital Region,48
+2020,Government,Region I - Ilocos Region,34
+2020,Government,Region II - Cagayan Valley,24
+2020,Government,Region III - Central Luzon,50
+2020,Government,Region IV-A CALABARZON,56
+2020,Government,Region IX - Zamboanga Peninsula,10
+2020,Government,Region V - Bicol Region,22
+2020,Government,Region VI - Western Visayas,35
+2020,Government,Region VII - Central Visayas,21
+2020,Government,Region VIII - Eastern Visayas,23
+2020,Government,Region X - Northern Mindanao,22
+2020,Government,Region XI - Davao Region,12
+2020,Government,Region XII - SOCCSKSARGEN,13
+2020,Government,Region XIII - Caraga,12
+2020,Private,BARMM,6
+2020,Private,Cordillera Administrative Region,14
+2020,Private,MIMAROPA Region,14
+2020,Private,NCR - National Capital Region,112
+2020,Private,Region I - Ilocos Region,45
+2020,Private,Region II - Cagayan Valley,40
+2020,Private,Region III - Central Luzon,123
+2020,Private,Region IV-A CALABARZON,172
+2020,Private,Region IX - Zamboanga Peninsula,30
+2020,Private,Region V - Bicol Region,35
+2020,Private,Region VI - Western Visayas,31
+2020,Private,Region VII - Central Visayas,38
+2020,Private,Region VIII - Eastern Visayas,28
+2020,Private,Region X - Northern Mindanao,52
+2020,Private,Region XI - Davao Region,48
+2020,Private,Region XII - SOCCSKSARGEN,57
+2020,Private,Region XIII - Caraga,10
+2021,Government,BARMM,18
+2021,Government,Cordillera Administrative Region,14
+2021,Government,MIMAROPA Region,16
+2021,Government,NCR - National Capital Region,48
+2021,Government,Region I - Ilocos Region,34
+2021,Government,Region II - Cagayan Valley,25
+2021,Government,Region III - Central Luzon,53
+2021,Government,Region IV-A CALABARZON,57
+2021,Government,Region IX - Zamboanga Peninsula,12
+2021,Government,Region V - Bicol Region,22
+2021,Government,Region VI - Western Visayas,35
+2021,Government,Region VII - Central Visayas,22
+2021,Government,Region VIII - Eastern Visayas,23
+2021,Government,Region X - Northern Mindanao,22
+2021,Government,Region XI - Davao Region,12
+2021,Government,Region XII - SOCCSKSARGEN,15
+2021,Government,Region XIII - Caraga,12
+2021,Private,BARMM,6
+2021,Private,Cordillera Administrative Region,14
+2021,Private,MIMAROPA Region,14
+2021,Private,NCR - National Capital Region,111
+2021,Private,Region I - Ilocos Region,46
+2021,Private,Region II - Cagayan Valley,41
+2021,Private,Region III - Central Luzon,122
+2021,Private,Region IV-A CALABARZON,168
+2021,Private,Region IX - Zamboanga Peninsula,30
+2021,Private,Region V - Bicol Region,32
+2021,Private,Region VI - Western Visayas,30
+2021,Private,Region VII - Central Visayas,39
+2021,Private,Region VIII - Eastern Visayas,27
+2021,Private,Region X - Northern Mindanao,52
+2021,Private,Region XI - Davao Region,47
+2021,Private,Region XII - SOCCSKSARGEN,59
+2021,Private,Region XIII - Caraga,11
+2022,Government,BARMM,16
+2022,Government,Cordillera Administrative Region,14
+2022,Government,MIMAROPA Region,16
+2022,Government,NCR - National Capital Region,49
+2022,Government,Region I - Ilocos Region,32
+2022,Government,Region II - Cagayan Valley,25
+2022,Government,Region III - Central Luzon,52
+2022,Government,Region IV-A CALABARZON,52
+2022,Government,Region IX - Zamboanga Peninsula,12
+2022,Government,Region V - Bicol Region,22
+2022,Government,Region VI - Western Visayas,35
+2022,Government,Region VII - Central Visayas,22
+2022,Government,Region VIII - Eastern Visayas,24
+2022,Government,Region X - Northern Mindanao,22
+2022,Government,Region XI - Davao Region,12
+2022,Government,Region XII - SOCCSKSARGEN,17
+2022,Government,Region XIII - Caraga,12
+2022,Private,BARMM,10
+2022,Private,Cordillera Administrative Region,14
+2022,Private,MIMAROPA Region,11
+2022,Private,NCR - National Capital Region,111
+2022,Private,Region I - Ilocos Region,45
+2022,Private,Region II - Cagayan Valley,41
+2022,Private,Region III - Central Luzon,121
+2022,Private,Region IV-A CALABARZON,163
+2022,Private,Region IX - Zamboanga Peninsula,30
+2022,Private,Region V - Bicol Region,33
+2022,Private,Region VI - Western Visayas,30
+2022,Private,Region VII - Central Visayas,38
+2022,Private,Region VIII - Eastern Visayas,28
+2022,Private,Region X - Northern Mindanao,52
+2022,Private,Region XI - Davao Region,48
+2022,Private,Region XII - SOCCSKSARGEN,64
+2022,Private,Region XIII - Caraga,11
+2023,Government,BARMM,16
+2023,Government,Cordillera Administrative Region,14
+2023,Government,MIMAROPA Region,16
+2023,Government,NCR - National Capital Region,49
+2023,Government,Region I - Ilocos Region,35
+2023,Government,Region II - Cagayan Valley,24
+2023,Government,Region III - Central Luzon,58
+2023,Government,Region IV-A CALABARZON,56
+2023,Government,Region IX - Zamboanga Peninsula,12
+2023,Government,Region V - Bicol Region,22
+2023,Government,Region VI - Western Visayas,35
+2023,Government,Region VII - Central Visayas,22
+2023,Government,Region VIII - Eastern Visayas,21
+2023,Government,Region X - Northern Mindanao,23
+2023,Government,Region XI - Davao Region,12
+2023,Government,Region XII - SOCCSKSARGEN,17
+2023,Government,Region XIII - Caraga,13
+2023,Private,BARMM,10
+2023,Private,Cordillera Administrative Region,14
+2023,Private,MIMAROPA Region,15
+2023,Private,NCR - National Capital Region,108
+2023,Private,Region I - Ilocos Region,46
+2023,Private,Region II - Cagayan Valley,42
+2023,Private,Region III - Central Luzon,126
+2023,Private,Region IV-A CALABARZON,175
+2023,Private,Region IX - Zamboanga Peninsula,27
+2023,Private,Region V - Bicol Region,33
+2023,Private,Region VI - Western Visayas,30
+2023,Private,Region VII - Central Visayas,34
+2023,Private,Region VIII - Eastern Visayas,27
+2023,Private,Region X - Northern Mindanao,52
+2023,Private,Region XI - Davao Region,50
+2023,Private,Region XII - SOCCSKSARGEN,61
+2023,Private,Region XIII - Caraga,12
+2024,Government,BARMM,17
+2024,Government,Cordillera Administrative Region,16
+2024,Government,MIMAROPA Region,16
+2024,Government,NCR - National Capital Region,49
+2024,Government,Region I - Ilocos Region,36
+2024,Government,Region II - Cagayan Valley,25
+2024,Government,Region III - Central Luzon,58
+2024,Government,Region IV-A CALABARZON,56
+2024,Government,Region IX - Zamboanga Peninsula,12
+2024,Government,Region V - Bicol Region,22
+2024,Government,Region VI - Western Visayas,37
+2024,Government,Region VII - Central Visayas,22
+2024,Government,Region VIII - Eastern Visayas,21
+2024,Government,Region X - Northern Mindanao,23
+2024,Government,Region XI - Davao Region,13
+2024,Government,Region XII - SOCCSKSARGEN,19
+2024,Government,Region XIII - Caraga,14
+2024,Private,BARMM,9
+2024,Private,Cordillera Administrative Region,14
+2024,Private,MIMAROPA Region,16
+2024,Private,NCR - National Capital Region,106
+2024,Private,Region I - Ilocos Region,48
+2024,Private,Region II - Cagayan Valley,42
+2024,Private,Region III - Central Luzon,125
+2024,Private,Region IV-A CALABARZON,168
+2024,Private,Region IX - Zamboanga Peninsula,28
+2024,Private,Region V - Bicol Region,34
+2024,Private,Region VI - Western Visayas,31
+2024,Private,Region VII - Central Visayas,34
+2024,Private,Region VIII - Eastern Visayas,28
+2024,Private,Region X - Northern Mindanao,53
+2024,Private,Region XI - Davao Region,49
+2024,Private,Region XII - SOCCSKSARGEN,60
+2024,Private,Region XIII - Caraga,11

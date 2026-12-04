@@ -30,7 +30,7 @@ The project is executed through `main.py`, which connects the different modules 
 4. **Data Validation** – Checks missing values, negative counts, regional coverage, year coverage, national totals, hospital ownership totals, and differences against cleaned reference files.
 5. **Data Integration** – Produces annual summaries and a data catalog while preserving the separate measures and year coverage of each dataset.
 6. **Data Analysis** – Generates annual statistics, regional hospital summaries, and hospital sector changes.
-7. **Data Visualization** – Produces graphs illustrating practitioner trends, hospital sector comparisons, regional hospital distribution, and percentage changes.
+7. **Data Visualization** – Generates eight visualizations illustrating practitioner trends, regional practitioner distribution, hospital sector comparisons, regional hospital distribution, and percentage changes.
 
 ### Project Structure
 
@@ -59,6 +59,9 @@ DSA4153_Group6_FinalProject/
 │   ├── analysis.py
 │   └── viz.py
 │
+├── tests/
+│   └── test_workflow.py
+│
 ├── outputs/
 │   ├── acquired_raw/
 │   ├── integrated/
@@ -74,8 +77,9 @@ DSA4153_Group6_FinalProject/
 
 The project uses Python and the following libraries:
 
-- pandas
-- matplotlib
+- **pandas** – Data manipulation and analysis.
+- **matplotlib** – Data visualization.
+- **pytest** – Automated testing of the visualization module and complete workflow.
 
 Install the required dependencies using:
 
@@ -113,16 +117,42 @@ The script automatically runs all seven stages of the workflow and generates the
 - `hospital_sector_change_2020_2024.csv`
 
 **Visualizations (`outputs/visualizations/`)**
-- `practitioner_trends.png`
-- `hospital_sector_comparison.png`
-- `regional_hospital_distribution.png`
-- `hospital_sector_change.png`
+
+The project generates eight PNG visualizations:
+
+| Filename | Description |
+|---|---|
+| `practitioner_trends.png` | Shows annual trends in the total number of medical practitioners by category. |
+| `hospital_sector_comparison.png` | Compares annual hospital totals by ownership sector. |
+| `regional_hospital_distribution.png` | Presents the regional distribution of government and private hospitals. |
+| `hospital_sector_change.png` | Displays the percentage change in hospital counts by sector from 2020 to 2024. |
+| `medical_practitioners_line_2013_2023.png` | Illustrates medical practitioner trends across categories from 2013 to 2023. |
+| `practitioners_regional_year_heatmap.png` | Shows medical practitioner counts across regions and years through a heatmap. |
+| `hospitals_grouped_bar_by_year_and_sector.png` | Compares government and private hospital counts across years using grouped bars. |
+| `hospitals_regional_year_sector_heatmap.png` | Presents hospital counts across regions, years, and ownership sectors through a heatmap. |
 
 ### Validation and Execution
 
 The workflow generates a validation report before proceeding to integration and analysis. If validation returns a status other than `PASS`, the workflow stops and prompts the user to review the validation report.
 
 After successful validation, the project generates its integrated datasets, analysis reports, and visualizations.
+
+### Testing
+
+The project includes automated tests in `tests/test_workflow.py` to check the visualization outputs and the complete project workflow.
+
+Run the tests using:
+
+```bash
+python -m pytest -v
+```
+
+The visualization test checks that all eight expected PNG files are generated, exist, and contain data. The workflow test executes `main.py` and checks whether the complete process finishes successfully with a passing validation status.
+
+**Latest test result:**
+- `test_visualization_outputs` – PASSED
+- `test_complete_workflow` – PASSED
+- **Total: 2 passed**
 
 ### Data Limitations
 
@@ -141,7 +171,7 @@ The analysis describes the available healthcare workforce and hospital distribut
 | Cubol | Data Validation | Implemented validation checks to assess data consistency, completeness, and accuracy. |
 | Tilo | Data Integration | Integrated the processed datasets and prepared consolidated data outputs. |
 | Espiritu | Data Analysis | Conducted statistical analysis and generated analytical summaries. |
-| Alano | Visualization and Execution | Developed the visualization module, implemented the main workflow, generated visualizations, and tested the complete project execution. |
+| Alano | Visualization and Execution | Developed the visualization module, implemented the main workflow, generated eight visualizations, and tested the complete project execution. |
 
 ### Group 6
 

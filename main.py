@@ -95,6 +95,8 @@ def main():
     # 7. Generate visualizations
     print("\n[7/7] Generating visualizations...")
     visualization_files = create_visualizations(
+        practitioners,
+        hospitals,
         practitioner_stats,
         hospital_stats,
         regional_stats,
@@ -103,7 +105,7 @@ def main():
     )
 
     for file in visualization_files:
-        print("Generated:", file.relative_to(ROOT))
+        print("Generated:", file)
 
     print("\n========== WORKFLOW COMPLETED SUCCESSFULLY ==========")
 

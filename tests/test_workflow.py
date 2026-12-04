@@ -1,22 +1,39 @@
+
+from pathlib import Path
 import subprocess
 import sys
-from pathlib import Path
+
 import pandas as pd
 from src.viz import create_visualizations
 
 
 def test_visualization_outputs(tmp_path):
-    """Check that all four visualizations are generated."""
+    """Check that all eight visualizations are generated."""
 
     practitioners = pd.DataFrame({
         "Year": [2020, 2021, 2020, 2021],
         "Medical Practitioners": ["Doctors", "Doctors", "Nurses", "Nurses"],
-        "Total": [100, 120, 200, 230],
-        "Regional_Mean": [10, 12, 20, 23],
-        "Regional_Median": [10, 12, 20, 23],
+        "Region": ["NCR", "NCR", "CAR", "CAR"],
+        "Count": [100, 120, 200, 230],
     })
 
     hospitals = pd.DataFrame({
+        "Year": [2020, 2021, 2020, 2021, 2020, 2021, 2020, 2021],
+        "Type": [
+            "Government", "Government", "Government", "Government",
+            "Private", "Private", "Private", "Private",
+        ],
+        "Region": ["NCR", "NCR", "CAR", "CAR"] * 2,
+        "Count": [50, 55, 30, 35, 20, 25, 10, 15],
+    })
+
+    practitioner_stats = pd.DataFrame({
+        "Year": [2020, 2021, 2020, 2021],
+        "Medical Practitioners": ["Doctors", "Doctors", "Nurses", "Nurses"],
+        "Total": [100, 120, 200, 230],
+    })
+
+    hospital_stats = pd.DataFrame({
         "Year": [2020, 2021, 2020, 2021],
         "Type": ["Government", "Government", "Private", "Private"],
         "Total": [50, 55, 30, 35],
@@ -37,6 +54,8 @@ def test_visualization_outputs(tmp_path):
     files = create_visualizations(
         practitioners,
         hospitals,
+        practitioner_stats,
+        hospital_stats,
         regional,
         summary,
         tmp_path,
@@ -47,18 +66,24 @@ def test_visualization_outputs(tmp_path):
         "hospital_sector_comparison.png",
         "regional_hospital_distribution.png",
         "hospital_sector_change.png",
+        "medical_practitioners_line_2013_2023.png",
+        "practitioners_regional_year_heatmap.png",
+        "hospitals_grouped_bar_by_year_and_sector.png",
+        "hospitals_regional_year_sector_heatmap.png",
     }
 
     generated_files = {Path(file).name for file in files}
 
     assert generated_files == expected_files
+    assert len(files) == 8
 
-    for filename in expected_files:
-        assert (tmp_path / filename).exists()
-        assert (tmp_path / filename).stat().st_size > 0
+    for file in files:
+        assert Path(file).exists()
+        assert Path(file).stat().st_size > 0
+
 
 def test_complete_workflow():
-    """Check that the complete project workflow runs successfully."""
+    """Check that the entire project workflow runs successfully."""
 
     root = Path(__file__).resolve().parents[1]
 

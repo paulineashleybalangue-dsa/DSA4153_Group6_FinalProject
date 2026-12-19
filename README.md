@@ -1,180 +1,180 @@
-# DSA4153 Group 6 Final Project
-## Philippine Healthcare Infrastructure and Medical Personnel Analysis
+# Government Medical Practitioners and Regulated Hospitals across Philippine Regions
 
-### Project Overview
+**DSA4153 Programming for Data Science - Final Project - Study Group 6**
 
-This project examines the distribution of medical practitioners and regulated hospitals across the regions of the Philippines using government-provided datasets.
+| Member | Main responsibility (see `docs/collaboration/responsibility_matrix.md`) |
+|---|---|
+| Alano | Visualization (`src/viz.py`), workflow runner (`main.py`) |
+| Balangue | Acquisition and inspection (`src/acquisition.py`, `src/inspections.py`) |
+| Cubol | Validation (`src/validation.py`) |
+| Espiritu | Analysis (`src/analysis.py`) and NumPy computation (`src/numeric.py`) |
+| Fernandez | Cleaning (`src/cleaning.py`) |
+| Tilo | Integration (`src/integration.py`) |
 
-It processes two datasets:
-- **Table 9.14:** Medical practitioners by category and region.
-- **Table 9.18:** Regulated hospitals by region and ownership type.
+- **Repository:** https://github.com/paulineashleybalangue-dsa/DSA4153_Group6_FinalProject.git
+- **Final commit:** tag `final-submission`, commit `<FILL IN: output of git rev-parse final-submission>`
 
-The project applies a structured data workflow involving data acquisition, inspection, cleaning, validation, integration, analysis, and visualization. Its objective is to organize the available data into analysis-ready formats and present relevant patterns and comparisons across years and regions.
+---
 
-### Dataset Coverage
+## 1. Problem and questions
 
-| Dataset | Coverage | Information |
-|---|---|---|
-| Medical Practitioners | 2013–2023 | Doctors, dentists, nurses, and midwives across 17 regions |
-| Regulated Hospitals | 2020–2024 | Total, government, and private hospitals across 17 regions |
+Public health workers and hospitals are unevenly spread across the 17 Philippine regions. This project
+turns two PSA yearbook tables into checked, reproducible summaries for **regional health planners and students
+of Philippine health policy**.
 
-The original raw CSV files are retained in `data/raw/`. The cleaned reference files in `data/cleaned/` are used for comparison during validation.
+| # | Question |
+|---|---|
+| Q1 | How have practitioner counts changed over time? |
+| Q2 | How are practitioners distributed across regions? |
+| Q3 | How have hospital counts changed across regions and ownership types? |
 
-### Project Workflow
+Answers, with the code and output behind each one, are in `notebooks/analysis.html`.
 
-The project is executed through `main.py`, which connects the different modules in the `src/` directory.
+## 2. Data
 
-1. **Data Acquisition** – Copies the required raw datasets into the project outputs directory.
-2. **Data Inspection** – Examines the datasets' dimensions, empty cells, and basic contents.
-3. **Data Cleaning** – Parses and transforms the original datasets into normalized, analysis-ready formats.
-4. **Data Validation** – Checks missing values, negative counts, regional coverage, year coverage, national totals, hospital ownership totals, and differences against cleaned reference files.
-5. **Data Integration** – Produces annual summaries and a data catalog while preserving the separate measures and year coverage of each dataset.
-6. **Data Analysis** – Generates annual statistics, regional hospital summaries, and hospital sector changes.
-7. **Data Visualization** – Generates eight visualizations illustrating practitioner trends, regional practitioner distribution, hospital sector comparisons, regional hospital distribution, and percentage changes.
+| Table | Content | Years | Rows after cleaning |
+|---|---|---|---|
+| PSA PSY Table 9.14 | Government doctors, dentists, nurses, midwives by region | 2013-2023 | 748 (11 x 4 x 17) |
+| PSA PSY Table 9.18 | Regulated hospitals (total, government, private) by region | 2020-2024 | 255 (5 x 3 x 17) |
 
-### Project Structure
+The tables are **joined on `(year, region_key)`**. `data/reference/region_crosswalk.csv` maps both tables'
+region names to one key. The overlap is 2020-2023 (68 matched rows); unmatched rows are counted and saved.
+Sources, access dates, usage conditions, the data dictionary and all quality checks are in
+`docs/data_documentation.md` and `docs/data_dictionary.md`.
+
+The raw CSV snapshots in `data/raw/` are the only input. They are never edited; their SHA-256 hashes are
+recorded in `data/raw/MANIFEST.json` and checked on every run.
+
+## 3. Folder structure
 
 ```text
 DSA4153_Group6_FinalProject/
-│
+├── main.py                      # runs all 7 stages; python main.py --help
+├── requirements.txt             # pinned package versions
+├── .python-version              # 3.13
+├── pytest.ini
+├── src/                         # reusable modules (all functions documented)
+│   ├── config.py                # paths and constants
+│   ├── exceptions.py            # project error types
+│   ├── log_utils.py             # logging setup
+│   ├── acquisition.py           # 1 load raw files, hash + required-field checks
+│   ├── inspections.py           # 2 raw-table quality counts ("before" evidence)
+│   ├── cleaning.py              # 3 parse to tidy tables, before/after report
+│   ├── validation.py            # 4 schema + consistency checks
+│   ├── integration.py           # 5 merge on (year, region_key) with checks
+│   ├── numeric.py               #   NumPy: 3-D array, shares, YoY, Gini, growth
+│   ├── analysis.py              # 6 tables answering Q1-Q3
+│   └── viz.py                   # 7 reusable chart functions, 7 figures
+├── tests/                       # 65 pytest tests (normal, edge and invalid inputs)
+├── benchmarks/                  # efficiency comparison (original vs revised code)
+├── notebooks/
+│   ├── analysis.ipynb           # executed notebook
+│   └── analysis.html            # exported notebook
 ├── data/
-│   ├── raw/
-│   │   ├── T9_14_raw.csv
-│   │   └── T9_18_raw.csv
-│   │
-│   └── cleaned/
-│       ├── T9_14_cleaned.csv
-│       ├── T9_18_cleaned.csv
-│       ├── medical_practitioners_long.csv
-│       ├── medical_practitioners_wide.csv
-│       ├── regulated_hospitals_long.csv
-│       └── regulated_hospitals_wide.csv
-│
-├── src/
-│   ├── acquisition.py
-│   ├── inspections.py
-│   ├── cleaning.py
-│   ├── validation.py
-│   ├── integration.py
-│   ├── analysis.py
-│   └── viz.py
-│
-├── tests/
-│   └── test_workflow.py
-│
-├── outputs/
-│   ├── acquired_raw/
-│   ├── integrated/
-│   ├── reports/
-│   └── visualizations/
-│
-├── main.py
-├── requirements.txt
-└── README.md
+│   ├── raw/                     # T9_14_raw.csv, T9_18_raw.csv, MANIFEST.json
+│   └── reference/               # region_crosswalk.csv, hand-cleaned reference CSVs
+├── outputs/                     # everything below is regenerated by main.py
+│   ├── processed/               # tidy tables + cleaning_quality_report.csv
+│   ├── integrated/              # merged table, unmatched records, merge checks
+│   ├── reports/                 # validation report/checks, q1_*/q2_*/q3_* result tables
+│   ├── figures/                 # fig01-fig07 PNG
+│   ├── logs/                    # workflow.log
+│   ├── performance/             # benchmark results
+│   ├── test_results/            # pytest_summary.txt, junit.xml
+│   └── run_manifest.json        # versions, raw hashes, row counts of the last run
+├── docs/                        # data docs, debugging log, performance note, evidence map,
+│   └── collaboration/           #   peer reproduction, feedback response, AI disclosure,
+│                                #   responsibility matrix, review log, individual statements
+├── report/                      # Technical_Report.pdf (+ editable .docx)
+├── slides/                      # presentation PDF
+└── scripts/                     # make_submission.sh / .ps1
 ```
 
-### Requirements
+## 4. Environment
 
-The project uses Python and the following libraries:
+- **Python 3.13** (tested with 3.13.x). pandas 3.0 needs Python 3.11 or newer.
+- Package versions are pinned in `requirements.txt`: numpy 2.5.3, pandas 3.0.5, matplotlib 3.11.2,
+  seaborn 0.13.2, pytest 9.1.1 (plus nbconvert/ipykernel to re-run the notebook).
+- No API keys, credentials or internet access are needed after cloning.
 
-- **pandas** – Data manipulation and analysis.
-- **matplotlib** – Data visualization.
-- **pytest** – Automated testing of the visualization module and complete workflow.
+## 5. Setup, execution and tests (exact steps)
 
-Install the required dependencies using:
+**Windows (PowerShell)**
 
-```bash
-pip install -r requirements.txt
-```
-
-### How to Run the Project
-
-1. Clone the project repository.
-2. Open the project directory in your terminal or VS Code.
-3. Install the required dependencies.
-4. Execute the main workflow:
-
-```bash
+```powershell
+git clone <repository URL> DSA4153_Group6_FinalProject
+cd DSA4153_Group6_FinalProject
+git checkout final-submission
+py -3.13 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 python main.py
+python -m pytest
 ```
 
-The script automatically runs all seven stages of the workflow and generates the corresponding output files.
-
-### Generated Outputs
-
-**Integrated Data (`outputs/integrated/`)**
-- `practitioner_annual_summary.csv`
-- `hospital_annual_summary.csv`
-- `integrated_data_catalog.csv`
-
-**Analysis Reports (`outputs/reports/`)**
-- `validation_report.txt`
-- `practitioner_total_checks.csv`
-- `hospital_type_checks.csv`
-- `practitioner_year_category_statistics.csv`
-- `hospital_sector_annual_statistics.csv`
-- `hospital_regional_statistics.csv`
-- `hospital_sector_change_2020_2024.csv`
-
-**Visualizations (`outputs/visualizations/`)**
-
-The project generates eight PNG visualizations:
-
-| Filename | Description |
-|---|---|
-| `practitioner_trends.png` | Shows annual trends in the total number of medical practitioners by category. |
-| `hospital_sector_comparison.png` | Compares annual hospital totals by ownership sector. |
-| `regional_hospital_distribution.png` | Presents the regional distribution of government and private hospitals. |
-| `hospital_sector_change.png` | Displays the percentage change in hospital counts by sector from 2020 to 2024. |
-| `medical_practitioners_line_2013_2023.png` | Illustrates medical practitioner trends across categories from 2013 to 2023. |
-| `practitioners_regional_year_heatmap.png` | Shows medical practitioner counts across regions and years through a heatmap. |
-| `hospitals_grouped_bar_by_year_and_sector.png` | Compares government and private hospital counts across years using grouped bars. |
-| `hospitals_regional_year_sector_heatmap.png` | Presents hospital counts across regions, years, and ownership sectors through a heatmap. |
-
-### Validation and Execution
-
-The workflow generates a validation report before proceeding to integration and analysis. If validation returns a status other than `PASS`, the workflow stops and prompts the user to review the validation report.
-
-After successful validation, the project generates its integrated datasets, analysis reports, and visualizations.
-
-### Testing
-
-The project includes automated tests in `tests/test_workflow.py` to check the visualization outputs and the complete project workflow.
-
-Run the tests using:
+**macOS / Linux**
 
 ```bash
-python -m pytest -v
+git clone <repository URL> DSA4153_Group6_FinalProject
+cd DSA4153_Group6_FinalProject
+git checkout final-submission
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python main.py
+python -m pytest
 ```
 
-The visualization test checks that all eight expected PNG files are generated, exist, and contain data. The workflow test executes `main.py` and checks whether the complete process finishes successfully with a passing validation status.
+Expected result: `main.py` ends with `WORKFLOW COMPLETED SUCCESSFULLY - 10 tables, 7 figures` and exits with
+code 0; pytest reports `65 passed`.
 
-**Latest test result:**
-- `test_visualization_outputs` – PASSED
-- `test_complete_workflow` – PASSED
-- **Total: 2 passed**
+Optional steps:
 
-### Data Limitations
+```bash
+python -m pytest -v --junitxml=outputs/test_results/junit.xml > outputs/test_results/pytest_summary.txt
+python -m benchmarks.benchmark                                  # about 1 minute
+cd notebooks
+python -m jupyter nbconvert --to notebook --execute --inplace analysis.ipynb
+python -m jupyter nbconvert --to html analysis.ipynb
+```
 
-The datasets cover different time periods and represent different measures. Medical practitioner counts cover 2013–2023, while regulated hospital counts cover 2020–2024. Therefore, the two datasets are analyzed separately rather than combined into a single measure.
+**Checking a reproduction:** after `python main.py`, run
+`git status --short outputs/processed outputs/integrated outputs/reports`. No CSV file should be listed as
+modified, because the results are identical. (PNG files, logs and `run_manifest.json` contain timestamps or
+font differences and may change.)
 
-The project reports the values provided by the original source files. Differences in reported figures across years should be interpreted cautiously because the available datasets do not independently establish whether changes reflect actual changes in healthcare resources or differences in reporting and data coverage.
+## 6. Outputs
 
-The analysis describes the available healthcare workforce and hospital distribution data. It does not directly measure healthcare service quality, patient outcomes, or the adequacy of healthcare capacity relative to disease burden.
+| Location | Content |
+|---|---|
+| `outputs/processed/` | `practitioners_long.csv`, `hospitals_long.csv`, `hospitals_national.csv`, `cleaning_quality_report.csv` |
+| `outputs/reports/` | `validation_report.txt`, `validation_checks.csv`, check tables, `q1_*`, `q2_*`, `q3_*` result tables |
+| `outputs/integrated/` | `integrated_region_year.csv`, `merge_all_rows.csv`, `unmatched_records.csv`, `integration_checks.csv` |
+| `outputs/figures/` | `fig01`-`fig07` (Q1: 1-2, Q2: 3-5, Q3: 6-7) |
+| `outputs/performance/` | `benchmark_results.csv`, `benchmark_environment.txt` |
+| `outputs/test_results/` | `pytest_summary.txt`, `junit.xml` |
+| `outputs/logs/workflow.log` | log of the last run |
 
-## Group Contributions
+## 7. Limitations
 
-| Member | Assigned Responsibility | Contributions |
-|---|---|---|
-| Balangue | Data Acquisition and Inspection | Acquired the source datasets and conducted initial data inspection. |
-| Fernandez | Data Cleaning | Cleaned and standardized the raw datasets into structured formats. |
-| Cubol | Data Validation | Implemented validation checks to assess data consistency, completeness, and accuracy. |
-| Tilo | Data Integration | Integrated the processed datasets and prepared consolidated data outputs. |
-| Espiritu | Data Analysis | Conducted statistical analysis and generated analytical summaries. |
-| Alano | Visualization and Execution | Developed the visualization module, implemented the main workflow, generated eight visualizations, and tested the complete project execution. |
+- The two tables overlap only in 2020-2023, so the combined measure covers four years.
+- Table 9.14 shows a reporting break in 2019-2020 (20 and 18 of 68 regional series change by more than 50%),
+  so changes across that break may reflect coverage, not hiring.
+- No population, bed capacity, utilisation or disease data: results describe distribution, not adequacy.
+- "Government practitioners" combines regional-office and LGU staff and includes non-hospital staff, so
+  practitioners per government hospital is not a hospital staffing ratio.
+- Caraga 2013 is treated as not reported (all four categories printed as 0).
 
-### Group 6
+## 8. Documentation index
 
-**DSA4153 – Group 6**
-
-Final Project
+| File | Purpose |
+|---|---|
+| `docs/data_documentation.md` | sources, access dates, provenance, usage, quality and integration checks |
+| `docs/data_dictionary.md` | every column of every input and output table |
+| `docs/debugging_log.md` | documented defect and its verified correction |
+| `docs/performance_note.md` | efficiency measurement and decision |
+| `docs/peer_reproduction_record.md` | fresh-setup reproduction by another member |
+| `docs/evidence_map.md` | where each requirement is met |
+| `docs/feedback_response.md` | how each point of instructor feedback was addressed |
+| `docs/assistance_disclosure.md` | external resources and AI assistance |
+| `docs/collaboration/` | responsibility matrix, contribution/review log, individual statements |

@@ -1,0 +1,16 @@
+Fresh-environment check (pre-submission, run during revision - NOT the member peer reproduction)
+Date: 2026-12-19T04:59Z  OS: Linux x86_64  Python: Python 3.13.18
+Setup: new venv; python -m pip install -r requirements.txt
+
+$ python main.py
+2026-12-19 12:59:49 | INFO    | dsa4153.viz | Saved figure fig07_q3_regional_hospitals_by_sector.png
+2026-12-19 12:59:49 | INFO    | dsa4153 | Validation status: PASS
+2026-12-19 12:59:49 | INFO    | dsa4153 | WORKFLOW COMPLETED SUCCESSFULLY - 10 tables, 7 figures
+exit code: 0
+
+$ python -m pytest -q
+.................................................................        [100%]
+65 passed in 6.03s
+
+$ compare regenerated CSV outputs with the committed versions
+24 files compared, 0 differ

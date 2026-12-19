@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-19T04:44:23+00:00",
+  "files": {
+    "T9_14_raw.csv": {
+      "sha256": "eacb170c0c6514984f03ca0380fd08bd90471b2b6ed808d26bc98621e8ea14e8",
+      "bytes": 4878
+    },
+    "T9_18_raw.csv": {
+      "sha256": "04ce7f23015b45f0ca340097426d84285f86e0117e4f82a8f4955d24af5aeca8",
+      "bytes": 1649
+    }
+  }
+}

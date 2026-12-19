@@ -1,0 +1,205 @@
+year,region_key,doctors,dentists,nurses,midwives,total_practitioners,hospitals_government,hospitals_private,hospitals_total,_merge,region_name,island_group,sort_order
+2013,NCR,632,507,866,1166,3171,,,,left_only,NCR,Luzon,1
+2013,CAR,87,28,190,667,972,,,,left_only,CAR,Luzon,2
+2013,R01,162,102,230,960,1454,,,,left_only,Region I (Ilocos),Luzon,3
+2013,R02,111,74,233,867,1285,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2013,R03,316,185,570,1678,2749,,,,left_only,Region III (Central Luzon),Luzon,5
+2013,R04A,283,218,621,1939,3061,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2013,MIMAROPA,91,55,154,577,877,,,,left_only,MIMAROPA,Luzon,7
+2013,R05,166,82,264,1004,1516,,,,left_only,Region V (Bicol),Luzon,8
+2013,R06,254,122,456,1764,2596,,,,left_only,Region VI (Western Visayas),Visayas,9
+2013,R07,223,115,529,1564,2431,,,,left_only,Region VII (Central Visayas),Visayas,10
+2013,R08,159,103,250,963,1475,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2013,R09,80,43,210,574,907,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2013,R10,85,48,289,1059,1481,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2013,R11,89,61,165,725,1040,,,,left_only,Region XI (Davao),Mindanao,14
+2013,R12,119,55,452,843,1469,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2013,CARAGA,,,,,,,,,left_only,Caraga,Mindanao,16
+2013,BARMM,70,25,153,525,773,,,,left_only,BARMM,Mindanao,17
+2014,NCR,632,509,866,1208,3215,,,,left_only,NCR,Luzon,1
+2014,CAR,94,28,227,689,1038,,,,left_only,CAR,Luzon,2
+2014,R01,162,108,295,994,1559,,,,left_only,Region I (Ilocos),Luzon,3
+2014,R02,109,71,239,839,1258,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2014,R03,299,178,585,1638,2700,,,,left_only,Region III (Central Luzon),Luzon,5
+2014,R04A,235,167,580,1489,2471,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2014,MIMAROPA,86,55,165,592,898,,,,left_only,MIMAROPA,Luzon,7
+2014,R05,173,74,271,1048,1566,,,,left_only,Region V (Bicol),Luzon,8
+2014,R06,250,125,465,1740,2580,,,,left_only,Region VI (Western Visayas),Visayas,9
+2014,R07,257,118,620,1577,2572,,,,left_only,Region VII (Central Visayas),Visayas,10
+2014,R08,161,88,290,913,1452,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2014,R09,92,43,234,671,1040,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2014,R10,101,50,286,901,1338,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2014,R11,81,53,126,735,995,,,,left_only,Region XI (Davao),Mindanao,14
+2014,R12,118,60,531,981,1690,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2014,CARAGA,82,36,128,611,857,,,,left_only,Caraga,Mindanao,16
+2014,BARMM,70,25,153,525,773,,,,left_only,BARMM,Mindanao,17
+2015,NCR,701,616,1009,1230,3556,,,,left_only,NCR,Luzon,1
+2015,CAR,101,32,280,672,1085,,,,left_only,CAR,Luzon,2
+2015,R01,172,112,285,1036,1605,,,,left_only,Region I (Ilocos),Luzon,3
+2015,R02,101,62,204,795,1162,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2015,R03,336,196,648,1849,3029,,,,left_only,Region III (Central Luzon),Luzon,5
+2015,R04A,265,199,738,1814,3016,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2015,MIMAROPA,81,52,164,546,843,,,,left_only,MIMAROPA,Luzon,7
+2015,R05,166,95,288,1046,1595,,,,left_only,Region V (Bicol),Luzon,8
+2015,R06,251,130,443,1729,2553,,,,left_only,Region VI (Western Visayas),Visayas,9
+2015,R07,274,69,649,1747,2739,,,,left_only,Region VII (Central Visayas),Visayas,10
+2015,R08,167,83,555,987,1792,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2015,R09,97,39,159,528,823,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2015,R10,101,50,286,901,1338,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2015,R11,79,57,141,693,970,,,,left_only,Region XI (Davao),Mindanao,14
+2015,R12,119,53,387,979,1538,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2015,CARAGA,86,31,158,497,772,,,,left_only,Caraga,Mindanao,16
+2015,BARMM,85,46,126,600,857,,,,left_only,BARMM,Mindanao,17
+2016,NCR,718,597,1103,1248,3666,,,,left_only,NCR,Luzon,1
+2016,CAR,102,32,331,716,1181,,,,left_only,CAR,Luzon,2
+2016,R01,169,103,329,1030,1631,,,,left_only,Region I (Ilocos),Luzon,3
+2016,R02,105,61,230,813,1209,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2016,R03,304,180,600,1652,2736,,,,left_only,Region III (Central Luzon),Luzon,5
+2016,R04A,264,205,784,2016,3269,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2016,MIMAROPA,131,57,233,623,1044,,,,left_only,MIMAROPA,Luzon,7
+2016,R05,162,81,287,1002,1532,,,,left_only,Region V (Bicol),Luzon,8
+2016,R06,262,143,465,1719,2589,,,,left_only,Region VI (Western Visayas),Visayas,9
+2016,R07,233,121,385,1481,2220,,,,left_only,Region VII (Central Visayas),Visayas,10
+2016,R08,159,78,219,848,1304,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2016,R09,89,41,144,483,757,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2016,R10,127,60,215,982,1384,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2016,R11,78,58,147,669,952,,,,left_only,Region XI (Davao),Mindanao,14
+2016,R12,121,52,289,885,1347,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2016,CARAGA,86,59,152,628,925,,,,left_only,Caraga,Mindanao,16
+2016,BARMM,67,25,96,405,593,,,,left_only,BARMM,Mindanao,17
+2017,NCR,642,501,1014,1193,3350,,,,left_only,NCR,Luzon,1
+2017,CAR,98,29,323,640,1090,,,,left_only,CAR,Luzon,2
+2017,R01,173,94,408,1072,1747,,,,left_only,Region I (Ilocos),Luzon,3
+2017,R02,100,64,253,801,1218,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2017,R03,358,209,538,1883,2988,,,,left_only,Region III (Central Luzon),Luzon,5
+2017,R04A,350,232,745,1728,3055,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2017,MIMAROPA,88,52,161,625,926,,,,left_only,MIMAROPA,Luzon,7
+2017,R05,165,126,324,1000,1615,,,,left_only,Region V (Bicol),Luzon,8
+2017,R06,267,140,595,1724,2726,,,,left_only,Region VI (Western Visayas),Visayas,9
+2017,R07,211,126,444,1529,2310,,,,left_only,Region VII (Central Visayas),Visayas,10
+2017,R08,166,94,224,845,1329,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2017,R09,94,51,198,646,989,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2017,R10,132,71,281,1046,1530,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2017,R11,94,76,146,720,1036,,,,left_only,Region XI (Davao),Mindanao,14
+2017,R12,120,52,250,920,1342,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2017,CARAGA,68,26,99,413,606,,,,left_only,Caraga,Mindanao,16
+2017,BARMM,78,45,153,554,830,,,,left_only,BARMM,Mindanao,17
+2018,NCR,657,515,1013,1217,3402,,,,left_only,NCR,Luzon,1
+2018,CAR,93,29,161,683,966,,,,left_only,CAR,Luzon,2
+2018,R01,187,119,434,1191,1931,,,,left_only,Region I (Ilocos),Luzon,3
+2018,R02,103,60,227,842,1232,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2018,R03,306,177,561,1518,2562,,,,left_only,Region III (Central Luzon),Luzon,5
+2018,R04A,314,190,715,1697,2916,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2018,MIMAROPA,90,54,201,585,930,,,,left_only,MIMAROPA,Luzon,7
+2018,R05,149,95,336,1006,1586,,,,left_only,Region V (Bicol),Luzon,8
+2018,R06,263,139,439,1656,2497,,,,left_only,Region VI (Western Visayas),Visayas,9
+2018,R07,248,135,504,1700,2587,,,,left_only,Region VII (Central Visayas),Visayas,10
+2018,R08,164,81,286,922,1453,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2018,R09,93,41,209,662,1005,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2018,R10,122,66,216,970,1374,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2018,R11,78,61,152,670,961,,,,left_only,Region XI (Davao),Mindanao,14
+2018,R12,121,51,286,838,1296,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2018,CARAGA,67,17,99,413,596,,,,left_only,Caraga,Mindanao,16
+2018,BARMM,76,45,136,542,799,,,,left_only,BARMM,Mindanao,17
+2019,NCR,660,525,1042,1175,3402,,,,left_only,NCR,Luzon,1
+2019,CAR,94,39,673,805,1611,,,,left_only,CAR,Luzon,2
+2019,R01,187,117,422,1191,1917,,,,left_only,Region I (Ilocos),Luzon,3
+2019,R02,116,66,1339,1083,2604,,,,left_only,Region II (Cagayan Valley),Luzon,4
+2019,R03,299,165,544,1458,2466,,,,left_only,Region III (Central Luzon),Luzon,5
+2019,R04A,234,163,633,1285,2315,,,,left_only,Region IV-A (CALABARZON),Luzon,6
+2019,MIMAROPA,37,14,163,268,482,,,,left_only,MIMAROPA,Luzon,7
+2019,R05,118,69,756,813,1756,,,,left_only,Region V (Bicol),Luzon,8
+2019,R06,296,145,1083,1890,3414,,,,left_only,Region VI (Western Visayas),Visayas,9
+2019,R07,253,138,1830,1918,4139,,,,left_only,Region VII (Central Visayas),Visayas,10
+2019,R08,182,116,2042,1242,3582,,,,left_only,Region VIII (Eastern Visayas),Visayas,11
+2019,R09,113,26,1078,991,2208,,,,left_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2019,R10,40,17,126,353,536,,,,left_only,Region X (Northern Mindanao),Mindanao,13
+2019,R11,85,69,960,948,2062,,,,left_only,Region XI (Davao),Mindanao,14
+2019,R12,122,56,1279,1273,2730,,,,left_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2019,CARAGA,88,45,1031,772,1936,,,,left_only,Caraga,Mindanao,16
+2019,BARMM,77,2,110,419,608,,,,left_only,BARMM,Mindanao,17
+2020,NCR,759,667,1520,1272,4218,48,112,160,both,NCR,Luzon,1
+2020,CAR,110,41,795,808,1754,14,14,28,both,CAR,Luzon,2
+2020,R01,51,27,333,237,648,34,45,79,both,Region I (Ilocos),Luzon,3
+2020,R02,132,71,1214,1166,2583,24,40,64,both,Region II (Cagayan Valley),Luzon,4
+2020,R03,296,169,958,1479,2902,50,123,173,both,Region III (Central Luzon),Luzon,5
+2020,R04A,286,178,2124,1733,4321,56,172,228,both,Region IV-A (CALABARZON),Luzon,6
+2020,MIMAROPA,114,53,409,679,1255,14,14,28,both,MIMAROPA,Luzon,7
+2020,R05,177,91,1609,1454,3331,22,35,57,both,Region V (Bicol),Luzon,8
+2020,R06,315,138,1241,2011,3705,35,31,66,both,Region VI (Western Visayas),Visayas,9
+2020,R07,197,88,1608,1330,3223,21,38,59,both,Region VII (Central Visayas),Visayas,10
+2020,R08,184,98,1961,1314,3557,23,28,51,both,Region VIII (Eastern Visayas),Visayas,11
+2020,R09,113,26,1078,991,2208,10,30,40,both,Region IX (Zamboanga Peninsula),Mindanao,12
+2020,R10,175,67,1371,1846,3459,22,52,74,both,Region X (Northern Mindanao),Mindanao,13
+2020,R11,97,66,969,959,2091,12,48,60,both,Region XI (Davao),Mindanao,14
+2020,R12,152,55,1425,1334,2966,13,57,70,both,Region XII (SOCCSKSARGEN),Mindanao,15
+2020,CARAGA,93,51,950,724,1818,12,10,22,both,Caraga,Mindanao,16
+2020,BARMM,100,23,1381,1225,2729,18,6,24,both,BARMM,Mindanao,17
+2021,NCR,1053,598,2044,1309,5004,48,111,159,both,NCR,Luzon,1
+2021,CAR,118,32,767,814,1731,14,14,28,both,CAR,Luzon,2
+2021,R01,204,112,1387,1180,2883,34,46,80,both,Region I (Ilocos),Luzon,3
+2021,R02,158,90,1463,1176,2887,25,41,66,both,Region II (Cagayan Valley),Luzon,4
+2021,R03,316,185,1320,1478,3299,53,122,175,both,Region III (Central Luzon),Luzon,5
+2021,R04A,335,222,2397,1901,4855,57,168,225,both,Region IV-A (CALABARZON),Luzon,6
+2021,MIMAROPA,280,91,922,899,2192,16,14,30,both,MIMAROPA,Luzon,7
+2021,R05,179,82,1545,1319,3125,22,32,54,both,Region V (Bicol),Luzon,8
+2021,R06,330,123,1243,2015,3711,35,30,65,both,Region VI (Western Visayas),Visayas,9
+2021,R07,268,117,1635,1719,3739,22,39,61,both,Region VII (Central Visayas),Visayas,10
+2021,R08,186,98,1873,1075,3232,23,27,50,both,Region VIII (Eastern Visayas),Visayas,11
+2021,R09,113,33,1112,867,2125,12,30,42,both,Region IX (Zamboanga Peninsula),Mindanao,12
+2021,R10,162,56,937,1155,2310,22,52,74,both,Region X (Northern Mindanao),Mindanao,13
+2021,R11,97,66,969,959,2091,12,47,59,both,Region XI (Davao),Mindanao,14
+2021,R12,60,26,638,683,1407,15,59,74,both,Region XII (SOCCSKSARGEN),Mindanao,15
+2021,CARAGA,93,51,950,724,1818,12,11,23,both,Caraga,Mindanao,16
+2021,BARMM,94,11,1511,2288,3904,18,6,24,both,BARMM,Mindanao,17
+2022,NCR,923,571,2002,1268,4764,49,111,160,both,NCR,Luzon,1
+2022,CAR,109,40,652,877,1678,14,14,28,both,CAR,Luzon,2
+2022,R01,224,84,1173,1154,2635,32,45,77,both,Region I (Ilocos),Luzon,3
+2022,R02,150,65,1178,1186,2579,25,41,66,both,Region II (Cagayan Valley),Luzon,4
+2022,R03,359,192,1964,1767,4282,52,121,173,both,Region III (Central Luzon),Luzon,5
+2022,R04A,455,188,2244,1784,4671,52,163,215,both,Region IV-A (CALABARZON),Luzon,6
+2022,MIMAROPA,134,56,641,864,1695,16,11,27,both,MIMAROPA,Luzon,7
+2022,R05,172,81,1542,1417,3212,22,33,55,both,Region V (Bicol),Luzon,8
+2022,R06,388,137,1471,2111,4107,35,30,65,both,Region VI (Western Visayas),Visayas,9
+2022,R07,309,109,1745,1790,3953,22,38,60,both,Region VII (Central Visayas),Visayas,10
+2022,R08,205,76,1806,1402,3489,24,28,52,both,Region VIII (Eastern Visayas),Visayas,11
+2022,R09,108,33,916,816,1873,12,30,42,both,Region IX (Zamboanga Peninsula),Mindanao,12
+2022,R10,192,62,1241,1400,2895,22,52,74,both,Region X (Northern Mindanao),Mindanao,13
+2022,R11,134,76,888,844,1942,12,48,60,both,Region XI (Davao),Mindanao,14
+2022,R12,197,49,1337,1437,3020,17,64,81,both,Region XII (SOCCSKSARGEN),Mindanao,15
+2022,CARAGA,108,55,1141,729,2033,12,11,23,both,Caraga,Mindanao,16
+2022,BARMM,122,62,778,1144,2106,16,10,26,both,BARMM,Mindanao,17
+2023,NCR,971,565,1747,1260,4543,49,108,157,both,NCR,Luzon,1
+2023,CAR,115,55,727,887,1784,14,14,28,both,CAR,Luzon,2
+2023,R01,222,91,929,1445,2687,35,46,81,both,Region I (Ilocos),Luzon,3
+2023,R02,182,60,741,1130,2113,24,42,66,both,Region II (Cagayan Valley),Luzon,4
+2023,R03,400,194,1601,1831,4026,58,126,184,both,Region III (Central Luzon),Luzon,5
+2023,R04A,448,206,2082,1937,4673,56,175,231,both,Region IV-A (CALABARZON),Luzon,6
+2023,MIMAROPA,176,61,694,980,1911,16,15,31,both,MIMAROPA,Luzon,7
+2023,R05,195,78,1448,1393,3114,22,33,55,both,Region V (Bicol),Luzon,8
+2023,R06,391,129,1275,2166,3961,35,30,65,both,Region VI (Western Visayas),Visayas,9
+2023,R07,312,104,1288,1708,3412,22,34,56,both,Region VII (Central Visayas),Visayas,10
+2023,R08,203,55,1088,1382,2728,21,27,48,both,Region VIII (Eastern Visayas),Visayas,11
+2023,R09,100,39,882,925,1946,12,27,39,both,Region IX (Zamboanga Peninsula),Mindanao,12
+2023,R10,168,47,835,1037,2087,23,52,75,both,Region X (Northern Mindanao),Mindanao,13
+2023,R11,134,76,888,844,1942,12,50,62,both,Region XI (Davao),Mindanao,14
+2023,R12,184,45,831,1378,2438,17,61,78,both,Region XII (SOCCSKSARGEN),Mindanao,15
+2023,CARAGA,113,49,992,819,1973,13,12,25,both,Caraga,Mindanao,16
+2023,BARMM,102,35,994,1272,2403,16,10,26,both,BARMM,Mindanao,17
+2024,NCR,,,,,,49,106,155,right_only,NCR,Luzon,1
+2024,CAR,,,,,,16,14,30,right_only,CAR,Luzon,2
+2024,R01,,,,,,36,48,84,right_only,Region I (Ilocos),Luzon,3
+2024,R02,,,,,,25,42,67,right_only,Region II (Cagayan Valley),Luzon,4
+2024,R03,,,,,,58,125,183,right_only,Region III (Central Luzon),Luzon,5
+2024,R04A,,,,,,56,168,224,right_only,Region IV-A (CALABARZON),Luzon,6
+2024,MIMAROPA,,,,,,16,16,32,right_only,MIMAROPA,Luzon,7
+2024,R05,,,,,,22,34,56,right_only,Region V (Bicol),Luzon,8
+2024,R06,,,,,,37,31,68,right_only,Region VI (Western Visayas),Visayas,9
+2024,R07,,,,,,22,34,56,right_only,Region VII (Central Visayas),Visayas,10
+2024,R08,,,,,,21,28,49,right_only,Region VIII (Eastern Visayas),Visayas,11
+2024,R09,,,,,,12,28,40,right_only,Region IX (Zamboanga Peninsula),Mindanao,12
+2024,R10,,,,,,23,53,76,right_only,Region X (Northern Mindanao),Mindanao,13
+2024,R11,,,,,,13,49,62,right_only,Region XI (Davao),Mindanao,14
+2024,R12,,,,,,19,60,79,right_only,Region XII (SOCCSKSARGEN),Mindanao,15
+2024,CARAGA,,,,,,14,11,25,right_only,Caraga,Mindanao,16
+2024,BARMM,,,,,,17,9,26,right_only,BARMM,Mindanao,17

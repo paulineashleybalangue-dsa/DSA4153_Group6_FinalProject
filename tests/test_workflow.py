@@ -1,99 +1,37 @@
+"""End-to-end: the whole workflow runs from the command line into a temporary folder."""
 
-from pathlib import Path
+import json
+import shutil
 import subprocess
 import sys
 
-import pandas as pd
-from src.viz import create_visualizations
+from tests.conftest import ROOT
 
 
-def test_visualization_outputs(tmp_path):
-    """Check that all eight visualizations are generated."""
-
-    practitioners = pd.DataFrame({
-        "Year": [2020, 2021, 2020, 2021],
-        "Medical Practitioners": ["Doctors", "Doctors", "Nurses", "Nurses"],
-        "Region": ["NCR", "NCR", "CAR", "CAR"],
-        "Count": [100, 120, 200, 230],
-    })
-
-    hospitals = pd.DataFrame({
-        "Year": [2020, 2021, 2020, 2021, 2020, 2021, 2020, 2021],
-        "Type": [
-            "Government", "Government", "Government", "Government",
-            "Private", "Private", "Private", "Private",
-        ],
-        "Region": ["NCR", "NCR", "CAR", "CAR"] * 2,
-        "Count": [50, 55, 30, 35, 20, 25, 10, 15],
-    })
-
-    practitioner_stats = pd.DataFrame({
-        "Year": [2020, 2021, 2020, 2021],
-        "Medical Practitioners": ["Doctors", "Doctors", "Nurses", "Nurses"],
-        "Total": [100, 120, 200, 230],
-    })
-
-    hospital_stats = pd.DataFrame({
-        "Year": [2020, 2021, 2020, 2021],
-        "Type": ["Government", "Government", "Private", "Private"],
-        "Total": [50, 55, 30, 35],
-    })
-
-    regional = pd.DataFrame({
-        "Year": [2021, 2021, 2021, 2021],
-        "Type": ["Government", "Private", "Government", "Private"],
-        "Region": ["NCR", "NCR", "CAR", "CAR"],
-        "Count": [10, 8, 5, 4],
-    })
-
-    summary = pd.DataFrame({
-        "Sector": ["Government", "Private"],
-        "Percent change": [10.0, 16.67],
-    })
-
-    files = create_visualizations(
-        practitioners,
-        hospitals,
-        practitioner_stats,
-        hospital_stats,
-        regional,
-        summary,
-        tmp_path,
-    )
-
-    expected_files = {
-        "practitioner_trends.png",
-        "hospital_sector_comparison.png",
-        "regional_hospital_distribution.png",
-        "hospital_sector_change.png",
-        "medical_practitioners_line_2013_2023.png",
-        "practitioners_regional_year_heatmap.png",
-        "hospitals_grouped_bar_by_year_and_sector.png",
-        "hospitals_regional_year_sector_heatmap.png",
-    }
-
-    generated_files = {Path(file).name for file in files}
-
-    assert generated_files == expected_files
-    assert len(files) == 8
-
-    for file in files:
-        assert Path(file).exists()
-        assert Path(file).stat().st_size > 0
+def run_main(*args):
+    return subprocess.run([sys.executable, str(ROOT / "main.py"), *args], cwd=ROOT,
+                          capture_output=True, text=True, timeout=300)
 
 
-def test_complete_workflow():
-    """Check that the entire project workflow runs successfully."""
+def test_complete_workflow(tmp_path):
+    result = run_main("--output-dir", str(tmp_path))
+    assert result.returncode == 0, result.stderr
+    assert "WORKFLOW COMPLETED SUCCESSFULLY" in result.stderr       # log goes to stderr
+    manifest = json.loads((tmp_path / "run_manifest.json").read_text())
+    assert manifest["validation_status"] == "PASS"
+    assert manifest["rows"] == {"practitioners": 748, "hospitals": 255, "integrated_matched": 68}
+    assert len(list((tmp_path / "figures").glob("*.png"))) == 7
+    assert (tmp_path / "logs" / "workflow.log").stat().st_size > 0
 
-    root = Path(__file__).resolve().parents[1]
 
-    result = subprocess.run(
-        [sys.executable, str(root / "main.py")],
-        cwd=root,
-        capture_output=True,
-        text=True,
-    )
-
-    assert result.returncode == 0, result.stdout + result.stderr
-    assert "Validation status: PASS" in result.stdout
-    assert "WORKFLOW COMPLETED SUCCESSFULLY" in result.stdout
+def test_workflow_reports_missing_raw_file_and_exits_1(tmp_path):
+    """Run a copy of the project with one raw file removed."""
+    copy = tmp_path / "project"
+    shutil.copytree(ROOT, copy, ignore=shutil.ignore_patterns("outputs", ".git", "__pycache__", ".pytest_cache",
+                                                              "notebooks", "report", "slides", "docs"))
+    (copy / "data" / "raw" / "T9_18_raw.csv").unlink()
+    result = subprocess.run([sys.executable, str(copy / "main.py")], cwd=copy,
+                            capture_output=True, text=True, timeout=300)
+    assert result.returncode == 1
+    assert "DataAcquisitionError" in result.stderr
+    assert "T9_18_raw.csv" in (copy / "outputs" / "logs" / "workflow.log").read_text()

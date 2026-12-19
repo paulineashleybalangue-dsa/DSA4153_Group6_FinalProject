@@ -1,0 +1,18 @@
+dataset,check,passed,critical,detail
+T9_14 practitioners,No duplicate year/category/region keys,True,True,0 duplicates
+T9_14 practitioners,No missing raw counts,True,True,0 missing
+T9_14 practitioners,No negative counts,True,True,min = 0
+T9_14 practitioners,17 regions present,True,True,17 regions
+T9_14 practitioners,Years 2013-2023 present,True,True,"2013-2023, 11 years"
+T9_14 practitioners,All four categories in every year,True,True,Doctors/Dentists/Nurses/Midwives
+T9_14 practitioners,Regional sum = national total,True,True,44/44 year-category pairs match
+T9_14 practitioners,Region-years treated as not reported,True,False,CARAGA 2013
+T9_18 hospitals,No duplicate year/sector/region keys,True,True,0 duplicates
+T9_18 hospitals,No missing counts,True,True,0 missing
+T9_18 hospitals,No negative counts,True,True,min = 6
+T9_18 hospitals,17 regions present,True,True,17 regions
+T9_18 hospitals,Years 2020-2024 present,True,True,2020-2024
+T9_18 hospitals,Total = Government + Private (each region-year),True,True,85/85 region-years match
+T9_18 hospitals,Regional sum = national row (each year-sector),True,True,15/15 year-sectors match
+T9_14 practitioners,Parsed values equal reference file,True,False,748 cells compared
+T9_18 hospitals,Parsed values equal reference file,True,False,255 cells compared

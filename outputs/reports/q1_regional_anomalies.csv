@@ -1,0 +1,68 @@
+year,category,region_key,previous,current,change_pct,region_name
+2015,Dentists,BARMM,25,46,84.0,BARMM
+2015,Nurses,R08,290,555,91.4,Region VIII (Eastern Visayas)
+2016,Doctors,MIMAROPA,81,131,61.7,MIMAROPA
+2016,Dentists,R07,69,121,75.4,Region VII (Central Visayas)
+2016,Dentists,CARAGA,31,59,90.3,Caraga
+2016,Nurses,R08,555,219,-60.5,Region VIII (Eastern Visayas)
+2017,Dentists,R05,81,126,55.6,Region V (Bicol)
+2017,Dentists,CARAGA,59,26,-55.9,Caraga
+2017,Dentists,BARMM,25,45,80.0,BARMM
+2017,Nurses,BARMM,96,153,59.4,BARMM
+2018,Nurses,CAR,323,161,-50.2,CAR
+2019,Doctors,MIMAROPA,90,37,-58.9,MIMAROPA
+2019,Doctors,R10,122,40,-67.2,Region X (Northern Mindanao)
+2019,Dentists,MIMAROPA,54,14,-74.1,MIMAROPA
+2019,Dentists,R10,66,17,-74.2,Region X (Northern Mindanao)
+2019,Dentists,CARAGA,17,45,164.7,Caraga
+2019,Dentists,BARMM,45,2,-95.6,BARMM
+2019,Nurses,CAR,161,673,318.0,CAR
+2019,Nurses,R02,227,1339,489.9,Region II (Cagayan Valley)
+2019,Nurses,R05,336,756,125.0,Region V (Bicol)
+2019,Nurses,R06,439,1083,146.7,Region VI (Western Visayas)
+2019,Nurses,R07,504,1830,263.1,Region VII (Central Visayas)
+2019,Nurses,R08,286,2042,614.0,Region VIII (Eastern Visayas)
+2019,Nurses,R09,209,1078,415.8,Region IX (Zamboanga Peninsula)
+2019,Nurses,R11,152,960,531.6,Region XI (Davao)
+2019,Nurses,R12,286,1279,347.2,Region XII (SOCCSKSARGEN)
+2019,Nurses,CARAGA,99,1031,941.4,Caraga
+2019,Midwives,MIMAROPA,585,268,-54.2,MIMAROPA
+2019,Midwives,R10,970,353,-63.6,Region X (Northern Mindanao)
+2019,Midwives,R12,838,1273,51.9,Region XII (SOCCSKSARGEN)
+2019,Midwives,CARAGA,413,772,86.9,Caraga
+2020,Doctors,R01,187,51,-72.7,Region I (Ilocos)
+2020,Doctors,MIMAROPA,37,114,208.1,MIMAROPA
+2020,Doctors,R10,40,175,337.5,Region X (Northern Mindanao)
+2020,Dentists,R01,117,27,-76.9,Region I (Ilocos)
+2020,Dentists,MIMAROPA,14,53,278.6,MIMAROPA
+2020,Dentists,R10,17,67,294.1,Region X (Northern Mindanao)
+2020,Dentists,BARMM,2,23,1050.0,BARMM
+2020,Nurses,R03,544,958,76.1,Region III (Central Luzon)
+2020,Nurses,R04A,633,2124,235.5,Region IV-A (CALABARZON)
+2020,Nurses,MIMAROPA,163,409,150.9,MIMAROPA
+2020,Nurses,R05,756,1609,112.8,Region V (Bicol)
+2020,Nurses,R10,126,1371,988.1,Region X (Northern Mindanao)
+2020,Nurses,BARMM,110,1381,1155.5,BARMM
+2020,Midwives,R01,1191,237,-80.1,Region I (Ilocos)
+2020,Midwives,MIMAROPA,268,679,153.4,MIMAROPA
+2020,Midwives,R05,813,1454,78.8,Region V (Bicol)
+2020,Midwives,R10,353,1846,422.9,Region X (Northern Mindanao)
+2020,Midwives,BARMM,419,1225,192.4,BARMM
+2021,Doctors,R01,51,204,300.0,Region I (Ilocos)
+2021,Doctors,MIMAROPA,114,280,145.6,MIMAROPA
+2021,Doctors,R12,152,60,-60.5,Region XII (SOCCSKSARGEN)
+2021,Dentists,R01,27,112,314.8,Region I (Ilocos)
+2021,Dentists,MIMAROPA,53,91,71.7,MIMAROPA
+2021,Dentists,R12,55,26,-52.7,Region XII (SOCCSKSARGEN)
+2021,Dentists,BARMM,23,11,-52.2,BARMM
+2021,Nurses,R01,333,1387,316.5,Region I (Ilocos)
+2021,Nurses,MIMAROPA,409,922,125.4,MIMAROPA
+2021,Nurses,R12,1425,638,-55.2,Region XII (SOCCSKSARGEN)
+2021,Midwives,R01,237,1180,397.9,Region I (Ilocos)
+2021,Midwives,BARMM,1225,2288,86.8,BARMM
+2022,Doctors,MIMAROPA,280,134,-52.1,MIMAROPA
+2022,Doctors,R12,60,197,228.3,Region XII (SOCCSKSARGEN)
+2022,Dentists,R12,26,49,88.5,Region XII (SOCCSKSARGEN)
+2022,Dentists,BARMM,11,62,463.6,BARMM
+2022,Nurses,R12,638,1337,109.6,Region XII (SOCCSKSARGEN)
+2022,Midwives,R12,683,1437,110.4,Region XII (SOCCSKSARGEN)

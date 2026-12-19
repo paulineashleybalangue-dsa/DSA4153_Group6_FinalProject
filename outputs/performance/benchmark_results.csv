@@ -1,0 +1,10 @@
+operation,input_rows,original_ms,revised_ms,speedup_x,outputs_equal
+Parse Table 9.14,748,6.12,14.18,0.4,True
+Parse Table 9.14,2992,20.18,17.4,1.2,True
+Parse Table 9.14,6732,45.06,23.1,2.0,True
+Compare with reference file,748,272.73,18.9,14.4,True
+Compare with reference file,3740,1320.54,16.73,79.0,True
+Compare with reference file,14960,5485.62,22.85,240.1,True
+Gini per year x category,748,0.42,0.03,13.5,True
+Gini per year x category,68000,37.36,0.55,68.1,True
+Gini per year x category,680000,379.9,6.42,59.2,True

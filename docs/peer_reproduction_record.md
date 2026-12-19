@@ -21,7 +21,7 @@ This must be done by a member who did not write `main.py`, on their own computer
 | Reproduced by | Meghan Isabelle Espiritu |
 | Date and time | 10:52PM , December 19, 2026 |
 | Computer / OS | Windows 11 | 64-bit
-| Python version (`python --version`) | 3.14.6 |
+| Python version (`python --version`) | 3.13|
 | Commit (`git rev-parse HEAD`) | 89d58a68dc1c86697fb5e8d08740383665929c6f |
 | `pip install` succeeded? | yes |
 | `main.py` exit code and last log line | 0 |

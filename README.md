@@ -12,7 +12,7 @@
 | Tilo | Integration (`src/integration.py`) |
 
 - **Repository:** https://github.com/paulineashleybalangue-dsa/DSA4153_Group6_FinalProject.git
-- **Final commit:** tag `final-submission`, commit `<FILL IN: output of git rev-parse final-submission>`
+- **Final commit:** 89d58a68dc1c86697fb5e8d08740383665929c6f
 
 ---
 

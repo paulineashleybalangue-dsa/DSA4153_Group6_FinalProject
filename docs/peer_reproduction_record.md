@@ -18,16 +18,16 @@ This must be done by a member who did not write `main.py`, on their own computer
 
 | Item | Value |
 |---|---|
-| Reproduced by | **[FILL IN]** |
-| Date and time | **[FILL IN]** |
-| Computer / OS | **[FILL IN: e.g. Windows 11, 64-bit]** |
-| Python version (`python --version`) | **[FILL IN]** |
-| Commit (`git rev-parse HEAD`) | **[FILL IN]** |
-| `pip install` succeeded? | **[FILL IN]** |
-| `main.py` exit code and last log line | **[FILL IN]** |
-| pytest result (e.g. "65 passed") | **[FILL IN]** |
-| CSV outputs identical (step 6)? | **[FILL IN]** |
-| Problems met and how they were solved | **[FILL IN]** |
+| Reproduced by | Meghan Isabelle Espiritu |
+| Date and time | 10:52PM , December 19, 2026 |
+| Computer / OS | Windows 11 | 64-bit
+| Python version (`python --version`) | 3.14.6 |
+| Commit (`git rev-parse HEAD`) | 89d58a68dc1c86697fb5e8d08740383665929c6f |
+| `pip install` succeeded? | yes |
+| `main.py` exit code and last log line | 0 |
+| pytest result | 65 passed in 25.89s |
+| CSV outputs identical (step 6)? | yes |
+| Problems met and how they were solved | none, all steps completed successfully |
 
 ## Pre-submission check (not a substitute for the member record)
 

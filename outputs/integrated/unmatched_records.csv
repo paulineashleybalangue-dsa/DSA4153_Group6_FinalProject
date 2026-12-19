@@ -1,0 +1,137 @@
+year,region_key,region_name,_merge
+2013,NCR,NCR,left_only
+2013,CAR,CAR,left_only
+2013,R01,Region I (Ilocos),left_only
+2013,R02,Region II (Cagayan Valley),left_only
+2013,R03,Region III (Central Luzon),left_only
+2013,R04A,Region IV-A (CALABARZON),left_only
+2013,MIMAROPA,MIMAROPA,left_only
+2013,R05,Region V (Bicol),left_only
+2013,R06,Region VI (Western Visayas),left_only
+2013,R07,Region VII (Central Visayas),left_only
+2013,R08,Region VIII (Eastern Visayas),left_only
+2013,R09,Region IX (Zamboanga Peninsula),left_only
+2013,R10,Region X (Northern Mindanao),left_only
+2013,R11,Region XI (Davao),left_only
+2013,R12,Region XII (SOCCSKSARGEN),left_only
+2013,CARAGA,Caraga,left_only
+2013,BARMM,BARMM,left_only
+2014,NCR,NCR,left_only
+2014,CAR,CAR,left_only
+2014,R01,Region I (Ilocos),left_only
+2014,R02,Region II (Cagayan Valley),left_only
+2014,R03,Region III (Central Luzon),left_only
+2014,R04A,Region IV-A (CALABARZON),left_only
+2014,MIMAROPA,MIMAROPA,left_only
+2014,R05,Region V (Bicol),left_only
+2014,R06,Region VI (Western Visayas),left_only
+2014,R07,Region VII (Central Visayas),left_only
+2014,R08,Region VIII (Eastern Visayas),left_only
+2014,R09,Region IX (Zamboanga Peninsula),left_only
+2014,R10,Region X (Northern Mindanao),left_only
+2014,R11,Region XI (Davao),left_only
+2014,R12,Region XII (SOCCSKSARGEN),left_only
+2014,CARAGA,Caraga,left_only
+2014,BARMM,BARMM,left_only
+2015,NCR,NCR,left_only
+2015,CAR,CAR,left_only
+2015,R01,Region I (Ilocos),left_only
+2015,R02,Region II (Cagayan Valley),left_only
+2015,R03,Region III (Central Luzon),left_only
+2015,R04A,Region IV-A (CALABARZON),left_only
+2015,MIMAROPA,MIMAROPA,left_only
+2015,R05,Region V (Bicol),left_only
+2015,R06,Region VI (Western Visayas),left_only
+2015,R07,Region VII (Central Visayas),left_only
+2015,R08,Region VIII (Eastern Visayas),left_only
+2015,R09,Region IX (Zamboanga Peninsula),left_only
+2015,R10,Region X (Northern Mindanao),left_only
+2015,R11,Region XI (Davao),left_only
+2015,R12,Region XII (SOCCSKSARGEN),left_only
+2015,CARAGA,Caraga,left_only
+2015,BARMM,BARMM,left_only
+2016,NCR,NCR,left_only
+2016,CAR,CAR,left_only
+2016,R01,Region I (Ilocos),left_only
+2016,R02,Region II (Cagayan Valley),left_only
+2016,R03,Region III (Central Luzon),left_only
+2016,R04A,Region IV-A (CALABARZON),left_only
+2016,MIMAROPA,MIMAROPA,left_only
+2016,R05,Region V (Bicol),left_only
+2016,R06,Region VI (Western Visayas),left_only
+2016,R07,Region VII (Central Visayas),left_only
+2016,R08,Region VIII (Eastern Visayas),left_only
+2016,R09,Region IX (Zamboanga Peninsula),left_only
+2016,R10,Region X (Northern Mindanao),left_only
+2016,R11,Region XI (Davao),left_only
+2016,R12,Region XII (SOCCSKSARGEN),left_only
+2016,CARAGA,Caraga,left_only
+2016,BARMM,BARMM,left_only
+2017,NCR,NCR,left_only
+2017,CAR,CAR,left_only
+2017,R01,Region I (Ilocos),left_only
+2017,R02,Region II (Cagayan Valley),left_only
+2017,R03,Region III (Central Luzon),left_only
+2017,R04A,Region IV-A (CALABARZON),left_only
+2017,MIMAROPA,MIMAROPA,left_only
+2017,R05,Region V (Bicol),left_only
+2017,R06,Region VI (Western Visayas),left_only
+2017,R07,Region VII (Central Visayas),left_only
+2017,R08,Region VIII (Eastern Visayas),left_only
+2017,R09,Region IX (Zamboanga Peninsula),left_only
+2017,R10,Region X (Northern Mindanao),left_only
+2017,R11,Region XI (Davao),left_only
+2017,R12,Region XII (SOCCSKSARGEN),left_only
+2017,CARAGA,Caraga,left_only
+2017,BARMM,BARMM,left_only
+2018,NCR,NCR,left_only
+2018,CAR,CAR,left_only
+2018,R01,Region I (Ilocos),left_only
+2018,R02,Region II (Cagayan Valley),left_only
+2018,R03,Region III (Central Luzon),left_only
+2018,R04A,Region IV-A (CALABARZON),left_only
+2018,MIMAROPA,MIMAROPA,left_only
+2018,R05,Region V (Bicol),left_only
+2018,R06,Region VI (Western Visayas),left_only
+2018,R07,Region VII (Central Visayas),left_only
+2018,R08,Region VIII (Eastern Visayas),left_only
+2018,R09,Region IX (Zamboanga Peninsula),left_only
+2018,R10,Region X (Northern Mindanao),left_only
+2018,R11,Region XI (Davao),left_only
+2018,R12,Region XII (SOCCSKSARGEN),left_only
+2018,CARAGA,Caraga,left_only
+2018,BARMM,BARMM,left_only
+2019,NCR,NCR,left_only
+2019,CAR,CAR,left_only
+2019,R01,Region I (Ilocos),left_only
+2019,R02,Region II (Cagayan Valley),left_only
+2019,R03,Region III (Central Luzon),left_only
+2019,R04A,Region IV-A (CALABARZON),left_only
+2019,MIMAROPA,MIMAROPA,left_only
+2019,R05,Region V (Bicol),left_only
+2019,R06,Region VI (Western Visayas),left_only
+2019,R07,Region VII (Central Visayas),left_only
+2019,R08,Region VIII (Eastern Visayas),left_only
+2019,R09,Region IX (Zamboanga Peninsula),left_only
+2019,R10,Region X (Northern Mindanao),left_only
+2019,R11,Region XI (Davao),left_only
+2019,R12,Region XII (SOCCSKSARGEN),left_only
+2019,CARAGA,Caraga,left_only
+2019,BARMM,BARMM,left_only
+2024,NCR,NCR,right_only
+2024,CAR,CAR,right_only
+2024,R01,Region I (Ilocos),right_only
+2024,R02,Region II (Cagayan Valley),right_only
+2024,R03,Region III (Central Luzon),right_only
+2024,R04A,Region IV-A (CALABARZON),right_only
+2024,MIMAROPA,MIMAROPA,right_only
+2024,R05,Region V (Bicol),right_only
+2024,R06,Region VI (Western Visayas),right_only
+2024,R07,Region VII (Central Visayas),right_only
+2024,R08,Region VIII (Eastern Visayas),right_only
+2024,R09,Region IX (Zamboanga Peninsula),right_only
+2024,R10,Region X (Northern Mindanao),right_only
+2024,R11,Region XI (Davao),right_only
+2024,R12,Region XII (SOCCSKSARGEN),right_only
+2024,CARAGA,Caraga,right_only
+2024,BARMM,BARMM,right_only

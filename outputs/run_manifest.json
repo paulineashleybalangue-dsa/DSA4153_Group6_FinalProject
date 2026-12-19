@@ -1,0 +1,71 @@
+{
+  "finished_utc": "2026-12-19T13:33:10+00:00",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.3",
+      "matplotlib": "3.11.0",
+      "seaborn": "0.13.2",
+      "pytest": "9.0.3"
+    }
+  },
+  "raw_sha256": {
+    "T9_14_raw.csv": "eacb170c0c6514984f03ca0380fd08bd90471b2b6ed808d26bc98621e8ea14e8",
+    "T9_18_raw.csv": "04ce7f23015b45f0ca340097426d84285f86e0117e4f82a8f4955d24af5aeca8"
+  },
+  "validation_status": "PASS",
+  "rows": {
+    "practitioners": 748,
+    "hospitals": 255,
+    "integrated_matched": 68
+  },
+  "integration": {
+    "left_rows": 187,
+    "right_rows": 85,
+    "merged_rows": 204,
+    "matched_rows": 68,
+    "left_only_rows": 119,
+    "right_only_rows": 17,
+    "row_count_identity_holds": true,
+    "cardinality": "one_to_one (checked by pandas validate=)",
+    "overlap_years": "2020-2023",
+    "left_only_years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "right_only_years": [
+      2024
+    ],
+    "regions_matched_each_year": true,
+    "gov_hospital_total_preserved": true,
+    "practitioner_total_preserved": true
+  },
+  "analysis_tables": [
+    "q1_anomalies_per_year",
+    "q1_national_trend",
+    "q1_regional_anomalies",
+    "q2_concentration_gini",
+    "q2_regional_growth_2020_2023",
+    "q2_regional_shares",
+    "q2_workforce_per_gov_hospital",
+    "q3_hospital_regional_change",
+    "q3_hospital_sector_change",
+    "q3_hospital_sector_trend"
+  ],
+  "figures": [
+    "fig01_q1_national_practitioner_trend.png",
+    "fig02_q1_flagged_changes_per_year.png",
+    "fig03_q2_regional_practitioner_heatmap.png",
+    "fig04_q2_concentration_gini.png",
+    "fig05_q2_workforce_per_gov_hospital.png",
+    "fig06_q3_hospitals_by_sector.png",
+    "fig07_q3_regional_hospitals_by_sector.png"
+  ]
+}

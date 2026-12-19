@@ -1,0 +1,18 @@
+region_key,region_name,sort_order,island_group,practitioner_label,hospital_label
+NCR,NCR,1,Luzon,NCR a,NCR - National Capital Region
+CAR,CAR,2,Luzon,CAR,Cordillera Administrative Region
+R01,Region I (Ilocos),3,Luzon,I b,Region I - Ilocos Region
+R02,Region II (Cagayan Valley),4,Luzon,II b,Region II - Cagayan Valley
+R03,Region III (Central Luzon),5,Luzon,III b,Region III - Central Luzon
+R04A,Region IV-A (CALABARZON),6,Luzon,IV-A,Region IV-A CALABARZON
+MIMAROPA,MIMAROPA,7,Luzon,MIMA-ROPA,MIMAROPA Region
+R05,Region V (Bicol),8,Luzon,V b,Region V - Bicol Region
+R06,Region VI (Western Visayas),9,Visayas,VI,Region VI - Western Visayas
+R07,Region VII (Central Visayas),10,Visayas,VII,Region VII - Central Visayas
+R08,Region VIII (Eastern Visayas),11,Visayas,VIII b,Region VIII - Eastern Visayas
+R09,Region IX (Zamboanga Peninsula),12,Mindanao,IX b,Region IX - Zamboanga Peninsula
+R10,Region X (Northern Mindanao),13,Mindanao,X,Region X - Northern Mindanao
+R11,Region XI (Davao),14,Mindanao,XI,Region XI - Davao Region
+R12,Region XII (SOCCSKSARGEN),15,Mindanao,XII b,Region XII - SOCCSKSARGEN
+CARAGA,Caraga,16,Mindanao,Caraga,Region XIII - Caraga
+BARMM,BARMM,17,Mindanao,BARMM,BARMM

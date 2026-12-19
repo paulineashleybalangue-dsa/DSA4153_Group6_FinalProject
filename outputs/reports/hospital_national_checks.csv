@@ -1,0 +1,16 @@
+year,sector,regional_sum,national_count,difference,matches
+2020,Government,428,428,0,True
+2020,Private,855,855,0,True
+2020,Total,1283,1283,0,True
+2021,Government,440,440,0,True
+2021,Private,849,849,0,True
+2021,Total,1289,1289,0,True
+2022,Government,434,434,0,True
+2022,Private,850,850,0,True
+2022,Total,1284,1284,0,True
+2023,Government,445,445,0,True
+2023,Private,862,862,0,True
+2023,Total,1307,1307,0,True
+2024,Government,456,456,0,True
+2024,Private,856,856,0,True
+2024,Total,1312,1312,0,True

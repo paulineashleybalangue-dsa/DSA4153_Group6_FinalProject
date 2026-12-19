@@ -1,0 +1,18 @@
+region_key,region_name,island_group,doctors_share_pct,dentists_share_pct,nurses_share_pct,midwives_share_pct,all_practitioners_share_pct
+R04A,Region IV-A (CALABARZON),Luzon,10.14,10.91,10.93,8.65,9.79
+NCR,NCR,Luzon,21.99,29.91,9.17,5.63,9.52
+R03,Region III (Central Luzon),Luzon,9.06,10.27,8.41,8.18,8.43
+R06,Region VI (Western Visayas),Visayas,8.85,6.83,6.7,9.67,8.3
+R07,Region VII (Central Visayas),Visayas,7.07,5.51,6.76,7.63,7.15
+R05,Region V (Bicol),Luzon,4.42,4.13,7.6,6.22,6.52
+R08,Region VIII (Eastern Visayas),Visayas,4.6,2.91,5.71,6.17,5.71
+R01,Region I (Ilocos),Luzon,5.03,4.82,4.88,6.45,5.63
+R12,Region XII (SOCCSKSARGEN),Mindanao,4.17,2.38,4.36,6.15,5.11
+BARMM,BARMM,Mindanao,2.31,1.85,5.22,5.68,5.03
+R02,Region II (Cagayan Valley),Luzon,4.12,3.18,3.89,5.05,4.43
+R10,Region X (Northern Mindanao),Mindanao,3.8,2.49,4.39,4.63,4.37
+CARAGA,Caraga,Mindanao,2.56,2.59,5.21,3.66,4.13
+R09,Region IX (Zamboanga Peninsula),Mindanao,2.26,2.06,4.63,4.13,4.08
+R11,Region XI (Davao),Mindanao,3.03,4.02,4.66,3.77,4.07
+MIMAROPA,MIMAROPA,Luzon,3.99,3.23,3.64,4.38,4.0
+CAR,CAR,Luzon,2.6,2.91,3.82,3.96,3.74

@@ -1,0 +1,18 @@
+region_key,region_name,total_2020,total_2023,annual_growth_pct
+NCR,NCR,4218.0,4543.0,2.51
+CAR,CAR,1754.0,1784.0,0.57
+R01,Region I (Ilocos),648.0,2687.0,60.66
+R02,Region II (Cagayan Valley),2583.0,2113.0,-6.48
+R03,Region III (Central Luzon),2902.0,4026.0,11.53
+R04A,Region IV-A (CALABARZON),4321.0,4673.0,2.64
+MIMAROPA,MIMAROPA,1255.0,1911.0,15.05
+R05,Region V (Bicol),3331.0,3114.0,-2.22
+R06,Region VI (Western Visayas),3705.0,3961.0,2.25
+R07,Region VII (Central Visayas),3223.0,3412.0,1.92
+R08,Region VIII (Eastern Visayas),3557.0,2728.0,-8.47
+R09,Region IX (Zamboanga Peninsula),2208.0,1946.0,-4.12
+R10,Region X (Northern Mindanao),3459.0,2087.0,-15.5
+R11,Region XI (Davao),2091.0,1942.0,-2.43
+R12,Region XII (SOCCSKSARGEN),2966.0,2438.0,-6.33
+CARAGA,Caraga,1818.0,1973.0,2.76
+BARMM,BARMM,2729.0,2403.0,-4.15

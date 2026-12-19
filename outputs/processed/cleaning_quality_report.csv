@@ -1,0 +1,13 @@
+dataset,quality_measure,before_raw,after_cleaning
+T9_14,Empty cells (incl. layout padding),493,0
+T9_14,Blank separator rows,10,0
+T9_14,"Numbers stored as text with ',' separators",195,0
+T9_14,Duplicate year/category/region keys,n/a,0
+T9_14,Region-years printed as all-zero (treated as not reported),n/a,1
+T9_14,Missing values in analysis column 'count',n/a,4
+T9_18,Empty cells (incl. layout padding),58,0
+T9_18,"Numbers stored as text with ',' separators",5,0
+T9_18,Header cells with line breaks ('Govern-\nment'),5,0
+T9_18,First-column labels with repeated spaces (incl. title),2,0
+T9_18,Duplicate year/sector/region keys,n/a,0
+Both,Distinct region naming schemes,2,1

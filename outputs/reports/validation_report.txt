@@ -1,8 +1,19 @@
 Validation status: PASS
-Practitioner rows: 748
-Hospital rows: 255
-Practitioner national-total checks passed: 44/44
-Hospital Total = Government + Private checks passed: 85/85
-Raw-to-cleaned differing cells: 0
-Notes: Raw CSV files are the processing source; cleaned CSV files are comparison references only.
-Issues: None
+
+[PASS] T9_14 practitioners: No duplicate year/category/region keys -- 0 duplicates
+[PASS] T9_14 practitioners: No missing raw counts -- 0 missing
+[PASS] T9_14 practitioners: No negative counts -- min = 0
+[PASS] T9_14 practitioners: 17 regions present -- 17 regions
+[PASS] T9_14 practitioners: Years 2013-2023 present -- 2013-2023, 11 years
+[PASS] T9_14 practitioners: All four categories in every year -- Doctors/Dentists/Nurses/Midwives
+[PASS] T9_14 practitioners: Regional sum = national total -- 44/44 year-category pairs match
+[PASS] T9_14 practitioners: Region-years treated as not reported -- CARAGA 2013
+[PASS] T9_18 hospitals: No duplicate year/sector/region keys -- 0 duplicates
+[PASS] T9_18 hospitals: No missing counts -- 0 missing
+[PASS] T9_18 hospitals: No negative counts -- min = 6
+[PASS] T9_18 hospitals: 17 regions present -- 17 regions
+[PASS] T9_18 hospitals: Years 2020-2024 present -- 2020-2024
+[PASS] T9_18 hospitals: Total = Government + Private (each region-year) -- 85/85 region-years match
+[PASS] T9_18 hospitals: Regional sum = national row (each year-sector) -- 15/15 year-sectors match
+[PASS] T9_14 practitioners: Parsed values equal reference file -- 748 cells compared
+[PASS] T9_18 hospitals: Parsed values equal reference file -- 255 cells compared

@@ -1,0 +1,26 @@
+2026-12-19 21:33:05 | INFO    | dsa4153 | [1/7] Acquisition
+2026-12-19 21:33:05 | INFO    | dsa4153.acquisition | Acquired T9_14_raw.csv: 68 rows x 20 columns, sha256=eacb170c0c65..., hash_ok=True
+2026-12-19 21:33:05 | INFO    | dsa4153.acquisition | Acquired T9_18_raw.csv: 23 rows x 16 columns, sha256=04ce7f23015b..., hash_ok=True
+2026-12-19 21:33:05 | INFO    | dsa4153 | [2/7] Inspection
+2026-12-19 21:33:05 | INFO    | dsa4153 | T9_14_raw.csv: 68 rows, 20 columns, 493 empty cells, 10 blank rows
+2026-12-19 21:33:05 | INFO    | dsa4153 | T9_18_raw.csv: 23 rows, 16 columns, 58 empty cells, 2 blank rows
+2026-12-19 21:33:05 | INFO    | dsa4153 | [3/7] Cleaning
+2026-12-19 21:33:05 | INFO    | dsa4153.cleaning | Parsed Table 9.14: 748 rows (44 year-category blocks x 17 regions)
+2026-12-19 21:33:05 | WARNING | dsa4153.cleaning | Treating as not reported (all categories printed as 0): CARAGA 2013
+2026-12-19 21:33:05 | INFO    | dsa4153.cleaning | Parsed Table 9.18: 255 regional rows, 15 national rows
+2026-12-19 21:33:05 | INFO    | dsa4153 | [4/7] Validation
+2026-12-19 21:33:05 | INFO    | dsa4153.validation | Validation PASS: 17/17 checks passed
+2026-12-19 21:33:05 | INFO    | dsa4153 | [5/7] Integration
+2026-12-19 21:33:05 | INFO    | dsa4153.integration | Merged 187 workforce rows with 85 hospital rows: 68 matched, 119 left-only, 17 right-only
+2026-12-19 21:33:05 | INFO    | dsa4153 | [6/7] Analysis
+2026-12-19 21:33:05 | INFO    | dsa4153.analysis | Saved 10 analysis tables to C:\Users\Siopao\Downloads\Group6_FINAL\DSA4153_Group6_FinalProject\outputs\reports
+2026-12-19 21:33:05 | INFO    | dsa4153 | [7/7] Visualization
+2026-12-19 21:33:06 | INFO    | dsa4153.viz | Saved figure fig01_q1_national_practitioner_trend.png
+2026-12-19 21:33:06 | INFO    | dsa4153.viz | Saved figure fig02_q1_flagged_changes_per_year.png
+2026-12-19 21:33:08 | INFO    | dsa4153.viz | Saved figure fig03_q2_regional_practitioner_heatmap.png
+2026-12-19 21:33:08 | INFO    | dsa4153.viz | Saved figure fig04_q2_concentration_gini.png
+2026-12-19 21:33:09 | INFO    | dsa4153.viz | Saved figure fig05_q2_workforce_per_gov_hospital.png
+2026-12-19 21:33:09 | INFO    | dsa4153.viz | Saved figure fig06_q3_hospitals_by_sector.png
+2026-12-19 21:33:10 | INFO    | dsa4153.viz | Saved figure fig07_q3_regional_hospitals_by_sector.png
+2026-12-19 21:33:10 | INFO    | dsa4153 | Validation status: PASS
+2026-12-19 21:33:10 | INFO    | dsa4153 | WORKFLOW COMPLETED SUCCESSFULLY - 10 tables, 7 figures

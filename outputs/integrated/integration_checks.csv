@@ -1,0 +1,15 @@
+check,value
+left_rows,187
+right_rows,85
+merged_rows,204
+matched_rows,68
+left_only_rows,119
+right_only_rows,17
+row_count_identity_holds,True
+cardinality,one_to_one (checked by pandas validate=)
+overlap_years,2020-2023
+left_only_years,"[2013, 2014, 2015, 2016, 2017, 2018, 2019]"
+right_only_years,[2024]
+regions_matched_each_year,True
+gov_hospital_total_preserved,True
+practitioner_total_preserved,True

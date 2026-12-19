@@ -1,0 +1,18 @@
+region_name,island_group,total_practitioners,hospitals_government,practitioners_per_gov_hospital,doctors_per_gov_hospital,nurses_per_gov_hospital
+Region IX (Zamboanga Peninsula),Mindanao,1946,12,162.2,8.33,73.5
+Region XI (Davao),Mindanao,1942,12,161.8,11.17,74.0
+Region VII (Central Visayas),Visayas,3412,22,155.1,14.18,58.55
+Caraga,Mindanao,1973,13,151.8,8.69,76.31
+BARMM,Mindanao,2403,16,150.2,6.38,62.12
+Region XII (SOCCSKSARGEN),Mindanao,2438,17,143.4,10.82,48.88
+Region V (Bicol),Luzon,3114,22,141.5,8.86,65.82
+Region VIII (Eastern Visayas),Visayas,2728,21,129.9,9.67,51.81
+CAR,Luzon,1784,14,127.4,8.21,51.93
+MIMAROPA,Luzon,1911,16,119.4,11.0,43.38
+Region VI (Western Visayas),Visayas,3961,35,113.2,11.17,36.43
+NCR,Luzon,4543,49,92.7,19.82,35.65
+Region X (Northern Mindanao),Mindanao,2087,23,90.7,7.3,36.3
+Region II (Cagayan Valley),Luzon,2113,24,88.0,7.58,30.88
+Region IV-A (CALABARZON),Luzon,4673,56,83.4,8.0,37.18
+Region I (Ilocos),Luzon,2687,35,76.8,6.34,26.54
+Region III (Central Luzon),Luzon,4026,58,69.4,6.9,27.6

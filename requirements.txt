@@ -1,3 +1,10 @@
-pandas>=2.0
-matplotlib>=3.7
-pytest>=8.0
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+seaborn==0.13.2
+pytest==9.1.1
+# Only needed to re-execute the notebook and export it to HTML:
+nbconvert==7.18.0
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0

@@ -1,0 +1,1 @@
+Python 3.13.18, numpy 2.5.3, pandas 3.0.5, x86_64, Linux; median of 5 runs (time.perf_counter)

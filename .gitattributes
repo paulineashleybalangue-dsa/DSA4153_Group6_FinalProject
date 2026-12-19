@@ -1,0 +1,8 @@
+# Keep raw data byte-for-byte identical on every OS, so the SHA-256 check in
+# data/raw/MANIFEST.json passes on Windows too (no CRLF conversion).
+data/raw/** -text
+# Generated CSV/text outputs always use LF line endings.
+*.csv text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.py text eol=lf

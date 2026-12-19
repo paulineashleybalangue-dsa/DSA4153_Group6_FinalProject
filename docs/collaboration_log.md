@@ -4,7 +4,7 @@
 
 **Function/Method:** `inspect_raw_datasets()` and acquisition functions in `acquisition.py` — handles raw dataset inspection, source validation, and acquisition of the original PSA datasets.
 
-**Representative commit:** [Insert full commit hash from PR #1]
+**Representative commit:** 6fa8a10e9a7c42ca2a72a48cc73cbbd83a82ab06
 
 **Reviewed by:** Coleen Dian Fernandez
 
@@ -18,7 +18,7 @@
 
 **Function/Method:** `validate()` — performs structural, schema, aggregation, consistency, and reference-file checks for the cleaned T9_14 and T9_18 datasets. Generates validation reports and consistency-check CSV files.
 
-**Representative commit:** [Insert full commit hash from PR #3]
+**Representative commit:** c851640111274b8789ae52a16f6341115e5721ef
 
 **Reviewed by:** Mikaela Stefanie Tilo
 
@@ -32,7 +32,9 @@
 
 **Function/Method:** Visualization functions in `viz.py`, `main.py`, and workflow tests in `tests/test_workflow.py` — develops the eight visualizations, integrates the visualization module into the main workflow, and updates automated tests and documentation.
 
-**Representative commit:** `029f71faa0609dc05bd66cb840cd4e09831ba5f9`
+**Representative commit:** 
+27097f8f69b56e1a7797a13d8e4942eb689a04b1
+029f71faa0609dc05bd66cb840cd4e09831ba5f9
 
 **Reviewed by:** Pauline Ashley Balangue
 
@@ -48,7 +50,7 @@
 
 **Function/Method:** `integrate()` — processes and summarizes the annual practitioner and hospital datasets into separate CSV files and generates an integrated data catalog containing dataset metadata.
 
-**Representative commit:** [Insert full commit hash from PR #4]
+**Representative commit:** b036020f1b2110e55aa6cc1b6bd80ebb9adb4118
 
 **Reviewed by:** Meghan Isabelle Espiritu
 
@@ -62,7 +64,7 @@
 
 **Function/Method:** `run_analysis()` — calculates descriptive statistics for medical practitioners and hospitals, including annual totals, regional means and medians, hospital sector comparisons, and changes from 2020 to 2024.
 
-**Representative commit:** [Insert full commit hash from PR #5]
+**Representative commit:** c45a4ee00e07d2e213649c7b3d3b8c863a1506f8
 
 **Reviewed by:** Rolando Banjo Alano
 
@@ -76,7 +78,7 @@
 
 **Function/Method:** Dataset parsing functions and `clean_raw_datasets()` — processes the raw PSA T9_14 and T9_18 datasets, converts them into clean analysis-ready formats, and exports the cleaned long and wide CSV files.
 
-**Representative commit:** [Insert full commit hash from PR #2]
+**Representative commit:** 3f1551ee5fc1ea56d20be77a1841e3706c274255
 
 **Reviewed by:** Mary Belle Cubol
 
